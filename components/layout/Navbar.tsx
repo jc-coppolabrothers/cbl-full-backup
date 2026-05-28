@@ -33,7 +33,7 @@ export function Navbar() {
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
         isScrolled 
           ? "bg-[var(--cb-rich-cream)]/95 backdrop-blur-xl border-b border-[#EDE8E0]" 
-          : "bg-black/25 backdrop-blur-md"
+          : "bg-black/35 backdrop-blur-lg"
       )}
     >
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center">
