@@ -1,0 +1,42 @@
+import { SectionHeading } from "@/components/common/SectionHeading";
+import { Metadata } from "next";
+
+/**
+ * ABOUT PAGE — Company story, values, quiet credibility.
+ * Tone: Discreet, confident, heritage-focused.
+ */
+
+export const metadata: Metadata = {
+  title: "About Coppola Brothers",
+  description: "A legacy of uncompromising craft and quiet luxury. Learn the story behind Coppola Brothers LLC and the principles that guide every project.",
+};
+
+export default function AboutPage() {
+  return (
+    <div className="max-w-4xl mx-auto px-6 py-16">
+      <SectionHeading 
+        eyebrow="Our Story" 
+        title="Built on Craft.<br />Defined by Restraint." 
+      />
+
+      <div className="prose prose-xl mt-10 max-w-3xl text-[var(--cb-text-muted)]">
+        <p>Coppola Brothers was founded on a simple but rare belief: the most extraordinary homes are not the loudest — they are the ones that feel inevitable.</p>
+        
+        <p>For nearly two decades we have worked with families, developers, and institutions who value discretion as highly as they value beauty and quality. We do not advertise. We do not chase volume. We build relationships that last generations.</p>
+
+        <p>Our three divisions — Contractors Gone Wild, Construction Management, and CBULD — exist because we have seen every kind of project go wrong, and we have learned exactly how to make them right at the highest level.</p>
+      </div>
+
+      <div className="mt-16 pt-10 border-t grid md:grid-cols-3 gap-8 text-sm">
+        <div>
+          <div className="font-semibold tracking-widest text-xs mb-3 text-[var(--cb-gold)]">THE FOUNDING PRINCIPLE</div>
+          <div className="text-lg leading-tight">Do the work so well that the client never has to think about it again.</div>
+        </div>
+        <div className="md:col-span-2 text-[var(--cb-text-muted)]">
+          We remain a private, family-led firm. Every project receives the direct attention of the principals. 
+          This is not a model for scale. It is a model for excellence.
+        </div>
+      </div>
+    </div>
+  );
+}
