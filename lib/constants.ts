@@ -26,7 +26,6 @@ export const NAV_LINKS = [
   { href: "/cbuld", label: "CBULD Development" },
   { href: "/about", label: "About" },
   { href: "/gallery", label: "Gallery" },
-  { href: "/contact", label: "Contact" },
 ] as const;
 
 export type Division = typeof DIVISIONS[number];

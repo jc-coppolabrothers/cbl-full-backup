@@ -54,8 +54,12 @@ export function Navbar() {
                   className={cn(
                     "nav-link transition-colors",
                     isActive 
-                      ? "text-[var(--cb-navy)] font-semibold" 
-                      : "text-[var(--cb-text-primary)] hover:text-[var(--cb-navy)]"
+                      ? isScrolled 
+                        ? "text-[var(--cb-navy)] font-semibold" 
+                        : "text-white font-semibold"
+                      : isScrolled 
+                        ? "text-[var(--cb-text-primary)] hover:text-[var(--cb-navy)]" 
+                        : "text-white/90 hover:text-white"
                   )}
                 >
                   {link.label}
