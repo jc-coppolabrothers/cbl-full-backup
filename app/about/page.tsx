@@ -16,7 +16,12 @@ export default function AboutPage() {
     <div className="max-w-4xl mx-auto px-6 py-16">
       <SectionHeading 
         eyebrow="Our Story" 
-        title="Built on Craft.<br />Defined by Restraint." 
+        title={
+          <>
+            Built on Craft.<br />
+            Defined by Restraint.
+          </>
+        }
       />
 
       <div className="prose prose-xl mt-10 max-w-3xl text-[var(--cb-text-muted)]">
