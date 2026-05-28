@@ -36,7 +36,7 @@ When you see an Unsplash link in code comments, the image is loaded via `next/im
 2. Division card backgrounds
 3. CGW Before/After pairs (minimum 4 dramatic examples)
 4. Construction Management project examples
-5. CBULD development renders / photography (very important — cinematic coastlines)
+5. Ultra-Luxury Development renders / photography (very important — cinematic coastlines)
 6. Gallery grid (12-20 images minimum)
 7. About page team / process imagery
 

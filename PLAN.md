@@ -21,7 +21,7 @@ The website must communicate **ultra-luxury, understated global elegance** — n
 - Quiet luxury & timeless refinement
 - Trust through proven outcomes (especially Contractors Gone Wild)
 - Obsessive attention to detail
-- Strategic global partnerships (CBULD division)
+- Strategic global partnerships (Ultra-Luxury Development division)
 
 ---
 
@@ -72,7 +72,7 @@ The website must communicate **ultra-luxury, understated global elegance** — n
 ## 3. Site Structure & Information Architecture
 
 ### Primary Navigation (Exact Order)
-Home | Contractors Gone Wild | Construction Management | CBULD Development | About | Gallery | Contact
+Home | Contractors Gone Wild | Construction Management | Ultra-Luxury Development | About | Gallery | Contact
 
 ### Routes (App Router)
 
@@ -80,7 +80,7 @@ Home | Contractors Gone Wild | Construction Management | CBULD Development | Abo
 /                              → Homepage (hero + three divisions spotlight)
 /contractors-gone-wild         → Dedicated division page (links to separate domain)
 /construction-management       → Luxury renovations, historic, repositioning
-/cbuld                         → Ultra-luxury development (CBULD)
+/ultra-luxury-development     → Ultra-Luxury Development
 /about                         → Company story, leadership, values
 /gallery                       → Curated project imagery (filterable by division)
 /contact                       → Elegant contact form + studio details
@@ -114,7 +114,7 @@ Home | Contractors Gone Wild | Construction Management | CBULD Development | Abo
 - **Tone:** Quiet confidence, craftsmanship, heritage.
 - **Visuals:** Warm, detailed interior/exterior shots of high-end homes.
 
-#### 3. Coppola Brothers CBULD (`/cbuld`)
+#### 3. Ultra-Luxury Development (`/ultra-luxury-development`)
 - **Positioning:** "Completely obsessed with understated elegance and refinement. Catering to the global elite through strategic partnerships with the world’s most prestigious hospitality brands on the most exotic, exclusive, and luxurious coastlines."
 - **Focus:** Ultra-luxury real estate development.
 - **Aspirational references:** Kerzner (Atlantis, One&Only), Aman, Four Seasons Private Residences, etc.
@@ -138,7 +138,7 @@ CBLLC_Website_Build/
 │   │   └── page.tsx
 │   ├── construction-management/
 │   │   └── page.tsx
-│   ├── cbuld/
+│   ├── ultra-luxury-development/
 │   │   └── page.tsx
 │   ├── gallery/
 │   │   └── page.tsx

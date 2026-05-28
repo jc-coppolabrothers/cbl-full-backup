@@ -15,7 +15,7 @@ Designed to the highest standards of quiet global luxury (Kerzner International 
 Three core divisions are prominently featured exactly as specified:
 1. **Contractors Gone Wild** — Disaster recovery for wronged homeowners
 2. **Construction Management** — Luxury renovations & historic preservation
-3. **Coppola Brothers CBULD** — Ultra-luxury branded development
+3. **Ultra-Luxury Development** — Ultra-luxury branded development
 
 ## Tech Stack
 
@@ -39,7 +39,7 @@ Open http://localhost:3000
 - `/` — Cinematic homepage with three divisions
 - `/contractors-gone-wild` — Bold recovery positioning + link to separate domain
 - `/construction-management`
-- `/cbuld`
+- `/ultra-luxury-development`
 - `/about`, `/gallery`, `/contact`
 
 ## Asset Replacement (Critical)

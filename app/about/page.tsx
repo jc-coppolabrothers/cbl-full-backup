@@ -24,7 +24,7 @@ export default function AboutPage() {
         
         <p>For nearly two decades we have worked with families, developers, and institutions who value discretion as highly as they value beauty and quality. We do not advertise. We do not chase volume. We build relationships that last generations.</p>
 
-        <p>Our three divisions — Contractors Gone Wild, Construction Management, and CBULD — exist because we have seen every kind of project go wrong, and we have learned exactly how to make them right at the highest level.</p>
+        <p>Our three divisions — Contractors Gone Wild, Construction Management, and Ultra-Luxury Development — exist because we have seen every kind of project go wrong, and we have learned exactly how to make them right at the highest level.</p>
       </div>
 
       <div className="mt-16 pt-10 border-t grid md:grid-cols-3 gap-8 text-sm">

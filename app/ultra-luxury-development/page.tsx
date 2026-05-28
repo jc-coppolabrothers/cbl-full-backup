@@ -3,7 +3,7 @@ import { SectionHeading } from "@/components/common/SectionHeading";
 import { Metadata } from "next";
 
 /**
- * COPPOLA BROTHERS CBULD — Ultra Luxury Development
+ * COPPOLA BROTHERS — Ultra-Luxury Development
  * 
  * Exact positioning:
  * "Completely obsessed with understated elegance and refinement. Catering to the global elite 
@@ -12,11 +12,11 @@ import { Metadata } from "next";
  */
 
 export const metadata: Metadata = {
-  title: "CBULD | Ultra-Luxury Development & Branded Residences",
-  description: "Coppola Brothers CBULD creates extraordinary ultra-luxury real estate through strategic partnerships with the world’s most prestigious hospitality brands on the planet’s most exclusive coastlines.",
+  title: "Ultra-Luxury Development | Branded Residences",
+  description: "Coppola Brothers creates extraordinary ultra-luxury real estate through strategic partnerships with the world’s most prestigious hospitality brands on the planet’s most exclusive coastlines.",
 };
 
-export default function CBULDPage() {
+export default function UltraLuxuryDevelopmentPage() {
   return (
     <div className="bg-[#F8F6F1]">
       {/* Cinematic Hero */}
@@ -26,7 +26,7 @@ export default function CBULDPage() {
         
         <div className="relative z-10 text-center max-w-4xl px-6">
           <div className="text-xs tracking-[4px] text-[var(--cb-gold)] mb-4">A DIVISION OF COPPOLA BROTHERS</div>
-          <h1 className="font-serif text-[72px] md:text-[88px] tracking-[-3.5px] leading-none mb-4">CBULD</h1>
+          <h1 className="font-serif text-[64px] md:text-[78px] tracking-[-2.5px] leading-none mb-4">Ultra-Luxury<br />Development</h1>
           <p className="text-2xl tracking-tight text-white/90">Ultra-Luxury Development</p>
         </div>
       </div>
@@ -41,7 +41,7 @@ export default function CBULDPage() {
 
       <div className="max-w-6xl mx-auto px-6 pb-20">
         <SectionHeading 
-          eyebrow="The CBULD Standard" 
+          eyebrow="The Standard" 
           title="Branded Residences at the Highest Level" 
           description="We do not build product. We create legacy assets in collaboration with brands that define quiet luxury."
           align="center"
