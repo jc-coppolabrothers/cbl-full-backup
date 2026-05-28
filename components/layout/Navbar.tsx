@@ -29,12 +29,7 @@ export function Navbar() {
 
   return (
     <nav
-      className={cn(
-        "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
-        isScrolled 
-          ? "bg-[var(--cb-rich-cream)]/95 backdrop-blur-xl border-b border-[#EDE8E0]" 
-          : "bg-black/35 backdrop-blur-lg"
-      )}
+      className="fixed top-0 left-0 right-0 z-50 bg-[var(--cb-rich-cream)]/95 backdrop-blur-xl border-b border-[#EDE8E0] transition-all duration-300"
     >
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center">
         {/* Logo - Using full logo image as requested */}
