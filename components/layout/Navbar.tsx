@@ -69,8 +69,8 @@ export function Navbar() {
           </div>
         </div>
 
-        {/* Right side actions - with proper breathing room */}
-        <div className="hidden md:flex flex-shrink-0 ml-8">
+        {/* CTA Button — Matching left margin for symmetry */}
+        <div className="hidden md:flex flex-shrink-0 ml-10">
           <Link 
             href="/contact" 
             className="btn-luxury text-xs py-2.5 px-6"
