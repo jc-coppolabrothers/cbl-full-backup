@@ -32,8 +32,9 @@ export const metadata: Metadata = {
     template: "%s | Coppola Brothers LLC",
   },
   description: SEO.description,
+  metadataBase: new URL("https://coppolabrothers.com"), // Update when real domain is set
   icons: {
-    icon: "/logos/coppola-sawblade.png", // Will be improved with proper .ico
+    icon: "/logos/coppola-sawblade.png",
   },
   openGraph: {
     title: SEO.title,

@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X } from "lucide-react";
+import { Menu } from "lucide-react";
 import { Logo } from "@/components/common/Logo";
 import { NAV_LINKS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
@@ -74,13 +74,12 @@ export function Navbar() {
         {/* Mobile Menu — Refined Sheet */}
         <div className="md:hidden">
           <Sheet>
-            <SheetTrigger asChild>
-              <button 
-                aria-label="Open menu"
-                className="p-2 -mr-2 text-[var(--cb-navy)] hover:text-[var(--cb-gold)] transition-colors"
-              >
-                <Menu size={22} strokeWidth={1.75} />
-              </button>
+            {/* Use render pattern to avoid nested button (Base UI requirement) */}
+            <SheetTrigger
+              aria-label="Open menu"
+              className="p-2 -mr-2 text-[var(--cb-navy)] hover:text-[var(--cb-gold)] transition-colors"
+            >
+              <Menu size={22} strokeWidth={1.75} />
             </SheetTrigger>
             <SheetContent 
               side="right" 
@@ -89,11 +88,7 @@ export function Navbar() {
               <div className="flex flex-col h-full">
                 <div className="flex items-center justify-between px-6 h-20 border-b border-[#EDE8E0]">
                   <Logo variant="icon" />
-                  <SheetTrigger asChild>
-                    <button aria-label="Close menu" className="p-2">
-                      <X size={22} />
-                    </button>
-                  </SheetTrigger>
+                  {/* Built-in close button from SheetContent handles this */}
                 </div>
 
                 <div className="flex flex-col px-6 py-8 gap-6 text-lg">
