@@ -36,33 +36,37 @@ export function Navbar() {
           : "bg-transparent"
       )}
     >
-      <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-        {/* Logo */}
-        <Logo />
-
-        {/* Desktop Navigation — Quiet, Spacious, Elegant */}
-        <div className="hidden md:flex items-center gap-9 text-sm">
-          {NAV_LINKS.map((link) => {
-            const isActive = pathname === link.href;
-            return (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={cn(
-                  "nav-link transition-colors",
-                  isActive 
-                    ? "text-[var(--cb-navy)] font-semibold" 
-                    : "text-[var(--cb-text-primary)] hover:text-[var(--cb-navy)]"
-                )}
-              >
-                {link.label}
-              </Link>
-            );
-          })}
+      <div className="max-w-7xl mx-auto px-6 h-20 flex items-center">
+        {/* Logo - Using full logo image as requested */}
+        <div className="flex-shrink-0 mr-10">
+          <Logo variant="logo" />
         </div>
 
-        {/* Right side actions */}
-        <div className="hidden md:flex items-center gap-4">
+        {/* Desktop Navigation — Even, professional spacing */}
+        <div className="hidden md:flex flex-1 items-center justify-center">
+          <div className="flex items-center gap-8 lg:gap-10 text-sm">
+            {NAV_LINKS.map((link) => {
+              const isActive = pathname === link.href;
+              return (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className={cn(
+                    "nav-link transition-colors",
+                    isActive 
+                      ? "text-[var(--cb-navy)] font-semibold" 
+                      : "text-[var(--cb-text-primary)] hover:text-[var(--cb-navy)]"
+                  )}
+                >
+                  {link.label}
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Right side actions - with proper breathing room */}
+        <div className="hidden md:flex flex-shrink-0 ml-8">
           <Link 
             href="/contact" 
             className="btn-luxury text-xs py-2.5 px-6"
@@ -87,7 +91,7 @@ export function Navbar() {
             >
               <div className="flex flex-col h-full">
                 <div className="flex items-center justify-between px-6 h-20 border-b border-[#EDE8E0]">
-                  <Logo variant="icon" />
+                  <Logo variant="logo" className="scale-[0.85] origin-left" />
                   {/* Built-in close button from SheetContent handles this */}
                 </div>
 

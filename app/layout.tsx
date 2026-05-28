@@ -51,6 +51,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={`${playfair.variable} ${geistMono.variable} h-full antialiased`}
       style={{
         // Body font stack: Prioritize Arial / system UI as per brand guidelines

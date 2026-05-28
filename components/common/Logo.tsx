@@ -19,7 +19,22 @@ interface LogoProps {
  */
 export function Logo({ variant = "full", className, showText = true }: LogoProps) {
   const iconSrc = "/logos/coppola-sawblade.png";
-  const fullSrc = "/logos/coppola-brothers-logo.png";
+  const fullLogoSrc = "/logos/coppola-brothers-logo.png";
+
+  // Full logo image (preferred for header)
+  if (variant === "logo") {
+    return (
+      <Link href="/" className={cn("block", className)}>
+        <img
+          src={fullLogoSrc}
+          alt="Coppola Brothers"
+          className="h-9 w-auto object-contain"
+          width={160}
+          height={36}
+        />
+      </Link>
+    );
+  }
 
   if (variant === "icon") {
     return (
@@ -35,6 +50,7 @@ export function Logo({ variant = "full", className, showText = true }: LogoProps
     );
   }
 
+  // Default: sawblade + text (can be used in footer or elsewhere)
   return (
     <Link href="/" className={cn("flex items-center gap-3 group", className)}>
       <div className="flex items-center justify-center">
