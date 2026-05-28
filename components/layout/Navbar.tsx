@@ -33,7 +33,7 @@ export function Navbar() {
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
         isScrolled 
           ? "bg-[var(--cb-rich-cream)]/95 backdrop-blur-xl border-b border-[#EDE8E0]" 
-          : "bg-transparent"
+          : "bg-black/25 backdrop-blur-md"
       )}
     >
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center">
@@ -54,12 +54,8 @@ export function Navbar() {
                   className={cn(
                     "nav-link transition-colors",
                     isActive 
-                      ? isScrolled 
-                        ? "text-[var(--cb-navy)] font-semibold" 
-                        : "text-white font-semibold"
-                      : isScrolled 
-                        ? "text-[var(--cb-text-primary)] hover:text-[var(--cb-navy)]" 
-                        : "text-white/90 hover:text-white"
+                      ? "text-[var(--cb-navy)] font-semibold" 
+                      : "text-[var(--cb-text-primary)] hover:text-[var(--cb-navy)]"
                   )}
                 >
                   {link.label}
