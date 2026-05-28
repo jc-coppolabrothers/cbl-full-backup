@@ -28,9 +28,9 @@ export function Logo({ variant = "full", className, showText = true }: LogoProps
         <img
           src={fullLogoSrc}
           alt="Coppola Brothers"
-          className="h-9 w-auto object-contain"
-          width={160}
-          height={36}
+          className="h-12 w-auto object-contain"
+          width={192}
+          height={48}
         />
       </Link>
     );

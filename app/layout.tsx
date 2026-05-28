@@ -35,6 +35,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://coppolabrothers.com"), // Update when real domain is set
   icons: {
     icon: "/logos/coppola-sawblade.png",
+    apple: "/logos/coppola-sawblade.png",
   },
   openGraph: {
     title: SEO.title,
