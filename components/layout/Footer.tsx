@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Logo } from "@/components/common/Logo";
-import { NAV_LINKS, BRAND, DIVISIONS, CONTACT_INFO } from "@/lib/constants";
+import { NAV_LINKS, BRAND, DIVISIONS, CONTACT_INFO, SOCIAL_LINKS, LICENSES } from "@/lib/constants";
 
 /**
  * Minimal, refined footer.
@@ -69,12 +69,24 @@ export function Footer() {
           <div>
             © {currentYear} {BRAND.name}. All Rights Reserved.
           </div>
+
+          {/* Social Links + Licenses */}
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-[10px] tracking-[1.5px]">
+            {SOCIAL_LINKS.map((social, i) => (
+              <a key={i} href={social.href} target="_blank" rel="noopener noreferrer" className="hover:text-white/80 transition-colors">
+                {social.label}
+              </a>
+            ))}
+            <span className="hidden sm:inline text-white/20">|</span>
+            <span className="text-white/40">{LICENSES[0]} • {LICENSES[1]}</span>
+          </div>
+
           <div className="flex gap-x-6">
             <Link href="/contact" className="hover:text-white/80 transition-colors">Privacy</Link>
             <Link href="/contact" className="hover:text-white/80 transition-colors">Legal</Link>
-            <span className="hidden md:inline">Palm Beach, Florida</span>
           </div>
-          <div className="text-[10px] text-white/40">A PROTOTYPE — FOR INTERNAL REVIEW</div>
+
+          <div className="text-[10px] text-white/40 hidden lg:block">A PROTOTYPE — FOR INTERNAL REVIEW</div>
         </div>
       </div>
     </footer>

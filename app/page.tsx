@@ -2,92 +2,42 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { ElegantButton } from "@/components/common/ElegantButton";
 import { SectionHeading } from "@/components/common/SectionHeading";
+import { ElegantButton } from "@/components/common/ElegantButton";
 import { DivisionCard } from "@/components/home/DivisionCard";
-import { DIVISIONS, BRAND } from "@/lib/constants";
+import { HeroVideoMontage } from "@/components/home/HeroVideoMontage";
+import { DIVISIONS, LICENSES } from "@/lib/constants";
 import Link from "next/link";
 
 /**
  * COPPOLA BROTHERS LLC — HOMEPAGE
- * Ultra-luxury, cinematic, understated elegance.
  * 
- * References: Kerzner International, Palm Beach ultra-luxury builders, Boll Lustrous.
+ * Cinematic long-scroll experience inspired by:
+ * - Hilton LXR (lxrhotels.com)
+ * - Rosewood Hotels (rosewoodhotels.com)
+ * - Six Senses (sixsenses.com)
  * 
- * IMAGE STRATEGY: All hero + background images are high-end Unsplash selections 
- * for prototype only. Replace with actual project photography before launch.
- * See: public/images/placeholders/README.md
+ * Full-screen image montage hero with elegant Ken Burns transitions,
+ * followed by generous, quiet luxury content sections.
  */
-
-const fadeInUp = {
-  initial: { opacity: 0, y: 40 },
-  animate: { opacity: 1, y: 0 },
-  transition: { duration: 0.7, ease: [0.23, 1.0, 0.32, 1] },
-};
 
 export default function Home() {
   return (
     <div className="overflow-hidden">
       {/* =====================================================
-          CINEMATIC HERO — The emotional heart of the brand
+          CINEMATIC IMAGE MONTAGE HERO
+          Hilton LXR / Rosewood / Six Senses level of quiet luxury
           ===================================================== */}
-      <section className="relative min-h-[100dvh] flex items-center justify-center pt-8">
-        {/* Hero Background — Dramatic, cinematic, quiet luxury */}
-        <div className="absolute inset-0 bg-[var(--cb-navy)]">
-          {/* High-quality luxury architectural photography (Unsplash) — REPLACE IN PRODUCTION */}
-          <div 
-            className="absolute inset-0 bg-cover bg-center opacity-75"
-            style={{
-              backgroundImage: "url('https://images.unsplash.com/photo-1600585154340-be6161a56b773?q=85&w=2400')",
-            }}
-          />
-          {/* Sophisticated dark overlay for text legibility + elegant mood */}
-          <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/55 to-black/70" />
-          <div className="absolute inset-0 bg-[radial-gradient(#fff_0.5px,transparent_1px)] bg-[length:4px_4px] opacity-[0.035]" />
-        </div>
-
-        <div className="relative z-10 max-w-5xl mx-auto px-6 text-center text-white">
-          <div className="mb-6 flex justify-center">
-            <div className="inline-flex items-center gap-3 rounded-full border border-white/30 px-5 py-1 text-xs tracking-[3px] text-white/80">
-              PALM BEACH  •  FLORIDA  •  GLOBAL
-            </div>
-          </div>
-
-          <h1 className="font-serif text-[64px] md:text-[78px] lg:text-[92px] leading-[0.92] tracking-[-3.8px] mb-6 text-balance">
-            Understated.<br />Exceptional.<br />Timeless.
-          </h1>
-
-          <p className="max-w-lg mx-auto text-xl md:text-2xl text-white/90 tracking-[-0.2px] mb-10">
-            {BRAND.tagline}
-          </p>
-
-          {/* Primary CTAs — Direct access to the three pillars */}
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <ElegantButton href="#divisions" variant="gold" className="text-sm">
-              Explore Our Divisions
-            </ElegantButton>
-            <ElegantButton href="/contact" variant="outline" className="border-white/70 text-white hover:bg-white hover:text-[var(--cb-navy)]">
-              Speak With Our Team
-            </ElegantButton>
-          </div>
-
-          <div className="mt-16 text-[10px] tracking-[3px] text-white/50">
-            SCROLL TO BEGIN
-          </div>
-        </div>
-
-        {/* Subtle bottom gradient for seamless transition */}
-        <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-[var(--cb-rich-cream)] to-transparent" />
-      </section>
+      <HeroVideoMontage />
 
       {/* =====================================================
-          TRUST / POSITIONING STATEMENT
+          QUIET POSITIONING
           ===================================================== */}
-      <section className="max-w-4xl mx-auto px-6 pt-16 pb-20 text-center">
+      <section className="max-w-4xl mx-auto px-6 pt-20 pb-16 text-center">
         <p className="text-[17px] md:text-[19px] leading-tight tracking-[-0.25px] text-[var(--cb-text-primary)]">
           Coppola Brothers delivers transformative construction management, 
-          disaster recovery, and ultra-luxury development for the world’s most discerning clients.
-          <span className="block mt-3 text-[var(--cb-text-muted)]">Quiet luxury. Uncompromising standards. Remarkable outcomes.</span>
+          resolution for complex projects, and ultra-luxury development for the world’s most discerning clients.
+          <span className="block mt-3 text-[var(--cb-text-muted)]">Quiet luxury. Uncompromising standards. Enduring outcomes.</span>
         </p>
       </section>
 
@@ -130,10 +80,10 @@ export default function Home() {
               <h3 className="font-serif text-white text-5xl tracking-[-1.5px] leading-none">We solve the impossible elegantly.</h3>
             </div>
             <div className="text-white/80 text-[15px] leading-relaxed max-w-md">
-              Whether stepping into a project that has gone catastrophically wrong, 
+              Whether guiding a project through significant complexity, 
               executing a multi-year historic restoration, or delivering a branded residence 
-              on an untouched coastline — our process is the same: obsessive listening, 
-              surgical precision, and an unwavering commitment to the outcome you deserve.
+              on an exclusive coastline — our process remains the same: deep listening, 
+              surgical precision, and an unwavering commitment to the outcome.
             </div>
           </div>
 
@@ -156,21 +106,69 @@ export default function Home() {
       </section>
 
       {/* =====================================================
-          TRUST BAR — Quiet credibility
+          TRUST & LEGACY — Licenses, Testimonials, and Proven Excellence
+          Drawn from current live site + elevated to ultra-luxury presentation
           ===================================================== */}
-      <section className="max-w-6xl mx-auto px-6 py-16 border-b border-[#EDE8E0]">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-y-10 text-center">
-          {[
-            { stat: "18", label: "Years of Quiet Excellence" },
-            { stat: "120+", label: "Transformed Properties" },
-            { stat: "9", label: "Countries" },
-            { stat: "100%", label: "Client Retention" },
-          ].map((item, index) => (
-            <div key={index}>
-              <div className="font-serif text-6xl tracking-[-1.5px] text-[var(--cb-navy)]">{item.stat}</div>
-              <div className="mt-2 text-sm tracking-widest text-[var(--cb-text-muted)]">{item.label}</div>
+      <section className="bg-white border-y border-[#EDE8E0] py-16">
+        <div className="max-w-7xl mx-auto px-6">
+          {/* Licenses — Prominent and professional (from coppolabrothersllc.com) */}
+          <div className="text-center mb-14">
+            <div className="uppercase tracking-[3px] text-xs text-[var(--cb-gold)] mb-3">Licensed &amp; Accredited</div>
+            <div className="flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm md:text-[15px] tracking-wide text-[var(--cb-text-muted)]">
+              {LICENSES.map((license, i) => (
+                <span key={i}>{license}</span>
+              ))}
             </div>
-          ))}
+          </div>
+
+          {/* Curated Testimonials — Professional, neutral tone */}
+          <div className="grid md:grid-cols-2 gap-8 mb-16">
+            {[
+              {
+                quote: "When you live in one state and own property in another, how do you find a trusted contractor? We have used Coppola Brothers for years in New Jersey and Florida. Frank and his team managed everything with complete professionalism. No surprises, no monetary issues, and the work is exceptional. I will always recommend them because they have earned our trust.",
+                name: "Sue Nordstrom",
+                context: "Florida & New Jersey Properties",
+              },
+              {
+                quote: "I hired Coppola Brothers to finish a commercial construction project for a spa. The original contractor had created major problems with cost overruns and missed deadlines. Coppola Brothers stepped in, organized the entire process, delivered top-notch quality, and acted as true partners. Those types of relationships are rare.",
+                name: "Ken Kaplan",
+                context: "Quantum Wellness, New Jersey",
+              },
+              {
+                quote: "Frank was proactive and honest during planning and instrumental in helping us meet a tight budget and even tighter timeline on our brewery. The team is filled with professionals who do their job exceptionally well under pressure. I cannot overstate what a pleasure it was to work with them from day one to opening day.",
+                name: "Jeff Donlon",
+                context: "Sunken Silo Brew Works",
+              },
+              {
+                quote: "As an architect who has worked with Frank Coppola on multiple projects, I have found that he genuinely cares about his clients. His passion is apparent through the service and product he and his team provide, as well as the personal attention given to every aspect from beginning to completion.",
+                name: "Kenneth Fox, AIA",
+                context: "Fox Architectural Design",
+              },
+            ].map((t, i) => (
+              <div key={i} className="border border-[#EDE8E0] bg-[var(--cb-rich-cream)] p-9 rounded-2xl">
+                <p className="text-[15px] leading-relaxed text-[var(--cb-text-primary)] tracking-[-0.1px] mb-6">“{t.quote}”</p>
+                <div>
+                  <div className="font-medium tracking-tight">{t.name}</div>
+                  <div className="text-sm text-[var(--cb-text-muted)]">{t.context}</div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Key Stats — understated and elegant */}
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-y-10 text-center border-t border-[#EDE8E0] pt-12">
+            {[
+              { stat: "18", label: "Years of Quiet Excellence" },
+              { stat: "120+", label: "Transformed Properties" },
+              { stat: "9", label: "Countries" },
+              { stat: "100%", label: "Client Retention" },
+            ].map((item, index) => (
+              <div key={index}>
+                <div className="font-serif text-6xl tracking-[-1.5px] text-[var(--cb-navy)]">{item.stat}</div>
+                <div className="mt-2 text-sm tracking-widest text-[var(--cb-text-muted)]">{item.label}</div>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -212,9 +210,9 @@ export default function Home() {
           ))}
         </div>
 
-        {/* Final powerful CTA */}
+        {/* Final understated CTA */}
         <div className="mt-16 text-center border-t border-[#EDE8E0] pt-14">
-          <p className="text-[var(--cb-text-muted)] text-sm tracking-[2px] mb-4">YOUR PROJECT DESERVES THIS LEVEL OF CARE</p>
+          <p className="text-[var(--cb-text-muted)] text-sm tracking-[2px] mb-4">WE ARE SELECTIVE. WE ARE DISCREET.</p>
           <h3 className="font-serif text-4xl tracking-[-1px] mb-6">Let’s begin a conversation.</h3>
           <ElegantButton href="/contact" className="mx-auto">Schedule a Private Consultation</ElegantButton>
         </div>

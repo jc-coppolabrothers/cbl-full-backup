@@ -26,7 +26,7 @@ const contactSchema = z.object({
   name: z.string().min(2, "Please enter your name"),
   email: z.string().email("Please enter a valid email"),
   phone: z.string().optional(),
-  division: z.enum(["cgw", "construction", "ultra-luxury", "general"]),
+  division: z.enum(["legacy", "construction", "ultra-luxury", "general"]),
   message: z.string().min(20, "Please tell us a little more about your project"),
 });
 
@@ -106,7 +106,7 @@ export default function ContactPage() {
               <input {...register("phone")} placeholder="Phone Number (optional)" className="luxury-input" />
               <select {...register("division")} className="luxury-input">
                 <option value="general">General Inquiry</option>
-                <option value="cgw">Contractors Gone Wild</option>
+                <option value="legacy">Legacy Resolution</option>
                 <option value="construction">Construction Management</option>
                 <option value="ultra-luxury">Ultra-Luxury Development</option>
               </select>

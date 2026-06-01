@@ -10,7 +10,7 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Construction Management | Luxury Renovation & Historic Preservation",
-  description: "Masterful construction management for ultra-luxury homes. Complete renovations, historic restorations, and thoughtful repositioning delivered with obsessive precision.",
+  description: "Masterful construction management for ultra-luxury homes. Complete renovations, historic restorations, and thoughtful repositioning delivered with obsessive precision and craftsmanship.",
 };
 
 const services = [
@@ -35,7 +35,7 @@ export default function ConstructionManagementPage() {
       </div>
 
       <div className="max-w-4xl mx-auto px-6 py-16">
-        <p className="text-2xl tracking-[-0.3px] text-balance">We bring the same obsessive standards to every scale — from a 900-square-foot pied-à-terre to a 28,000-square-foot oceanfront estate.</p>
+        <p className="text-2xl tracking-[-0.3px] text-balance">We bring the same obsessive standards to every scale — from a 900-square-foot pied-à-terre to a 28,000-square-foot oceanfront estate — with the same level of care and precision.</p>
 
         <div className="my-14 h-px bg-gradient-to-r from-transparent via-[var(--cb-gold)]/40 to-transparent" />
 

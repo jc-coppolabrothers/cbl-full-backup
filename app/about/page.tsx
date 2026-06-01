@@ -1,4 +1,5 @@
 import { SectionHeading } from "@/components/common/SectionHeading";
+import { LICENSES } from "@/lib/constants";
 import { Metadata } from "next";
 
 /**
@@ -29,7 +30,7 @@ export default function AboutPage() {
         
         <p>For nearly two decades we have worked with families, developers, and institutions who value discretion as highly as they value beauty and quality. We do not advertise. We do not chase volume. We build relationships that last generations.</p>
 
-        <p>Our three divisions — Contractors Gone Wild, Construction Management, and Ultra-Luxury Development — exist because we have seen every kind of project go wrong, and we have learned exactly how to make them right at the highest level.</p>
+        <p>Our three divisions — Legacy Resolution, Construction Management, and Ultra-Luxury Development — exist because we have seen every kind of project encounter complexity, and we have learned exactly how to bring them to exceptional resolution at the highest level.</p>
       </div>
 
       <div className="mt-16 pt-10 border-t grid md:grid-cols-3 gap-8 text-sm">
@@ -40,6 +41,14 @@ export default function AboutPage() {
         <div className="md:col-span-2 text-[var(--cb-text-muted)]">
           We remain a private, family-led firm. Every project receives the direct attention of the principals. 
           This is not a model for scale. It is a model for excellence.
+        </div>
+      </div>
+
+      {/* Licenses — Prominent and professional */}
+      <div className="mt-16 pt-10 border-t">
+        <div className="uppercase tracking-[3px] text-xs text-[var(--cb-gold)] mb-4">LICENSED TO SERVE</div>
+        <div className="flex flex-wrap gap-x-6 gap-y-1 text-[15px] text-[var(--cb-text-muted)]">
+          {LICENSES.map((lic, i) => <span key={i}>{lic}</span>)}
         </div>
       </div>
     </div>

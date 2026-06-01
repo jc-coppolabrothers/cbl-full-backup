@@ -4,7 +4,7 @@ import React, { useState } from "react";
 
 /**
  * Elegant Before/After comparison component.
- * For Contractors Gone Wild — dramatic, honest storytelling.
+ * For Legacy Resolution — refined, accountable storytelling for complex projects.
  * 
  * FUTURE: Replace static images with real project photography.
  * Consider adding a draggable slider for even more impact (framer-motion).

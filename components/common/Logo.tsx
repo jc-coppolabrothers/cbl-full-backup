@@ -5,7 +5,7 @@ import Link from "next/link";
 import { cn } from "@/lib/utils";
 
 interface LogoProps {
-  variant?: "full" | "icon";
+  variant?: "full" | "icon" | "logo";
   className?: string;
   showText?: boolean;
 }

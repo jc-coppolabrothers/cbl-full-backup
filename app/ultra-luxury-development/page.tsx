@@ -27,15 +27,14 @@ export default function UltraLuxuryDevelopmentPage() {
         <div className="relative z-10 text-center max-w-4xl px-6">
           <div className="text-xs tracking-[4px] text-[var(--cb-gold)] mb-4">A DIVISION OF COPPOLA BROTHERS</div>
           <h1 className="font-serif text-[64px] md:text-[78px] tracking-[-2.5px] leading-none mb-4">Ultra-Luxury<br />Development</h1>
-          <p className="text-2xl tracking-tight text-white/90">Ultra-Luxury Development</p>
+          <p className="text-2xl tracking-tight text-white/90">Global vision. Quiet luxury.</p>
         </div>
       </div>
 
       <div className="max-w-3xl mx-auto px-6 py-20 text-center">
         <p className="text-xl tracking-[-0.25px] text-balance">
           We are completely obsessed with understated elegance and refinement.<br className="hidden md:block" />
-          We develop for the global elite — in partnership with the world’s most prestigious hospitality brands — 
-          on the most exclusive coastlines on earth.
+          We develop extraordinary branded residences for the global elite in strategic partnership with the world’s most prestigious hospitality brands — on the most exclusive coastlines.
         </p>
       </div>
 
