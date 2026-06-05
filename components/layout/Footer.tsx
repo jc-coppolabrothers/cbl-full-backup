@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Logo } from "@/components/common/Logo";
-import { NAV_LINKS, BRAND, DIVISIONS, CONTACT_INFO, SOCIAL_LINKS, LICENSES } from "@/lib/constants";
+import { BRAND, DIVISIONS, CONTACT_INFO, SOCIAL_LINKS, LICENSES } from "@/lib/constants";
 
 /**
  * Minimal, refined footer.
@@ -45,13 +45,31 @@ export function Footer() {
           <div className="md:col-span-3">
             <div className="uppercase tracking-[2px] text-xs mb-4 text-white/50">Explore</div>
             <ul className="space-y-2.5 text-[15px] mb-8">
-              {NAV_LINKS.filter(l => !["/", "/contact"].includes(l.href)).map((link) => (
-                <li key={link.href}>
-                  <Link href={link.href} className="hover:text-[var(--cb-gold)] transition-colors">
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
+              <li>
+                <Link href="/construction-management" className="hover:text-[var(--cb-gold)] transition-colors">
+                  Construction Management
+                </Link>
+              </li>
+              <li>
+                <Link href="/ultra-luxury-development" className="hover:text-[var(--cb-gold)] transition-colors">
+                  Ultra-Luxury Development
+                </Link>
+              </li>
+              <li>
+                <Link href="/owners-representation" className="hover:text-[var(--cb-gold)] transition-colors">
+                  Owner's Representation
+                </Link>
+              </li>
+              <li>
+                <Link href="/our-reputation" className="hover:text-[var(--cb-gold)] transition-colors">
+                  Our Reputation
+                </Link>
+              </li>
+              <li>
+                <Link href="/about" className="hover:text-[var(--cb-gold)] transition-colors">
+                  Meet the Team
+                </Link>
+              </li>
             </ul>
 
             <a 

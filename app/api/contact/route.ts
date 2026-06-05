@@ -37,7 +37,7 @@ import { NextRequest, NextResponse } from "next/server";
  * 4. In this route (after validation):
  *    - Insert row into `leads`
  *    - Send transactional email (Resend recommended):
- *        - Beautiful branded template to studio@coppolabrothers.com
+ *        - Beautiful branded template to info@coppolabrothersllc.com
  *        - Auto-reply to the prospect
  *
  * 5. Add environment variables (see .env.example)
@@ -88,7 +88,7 @@ export async function POST(request: NextRequest) {
   } catch (error) {
     console.error("Contact API error:", error);
     return NextResponse.json({ 
-      error: "Something went wrong. Please email studio@coppolabrothers.com directly." 
+      error: "Something went wrong. Please email info@coppolabrothersllc.com directly." 
     }, { status: 500 });
   }
 }

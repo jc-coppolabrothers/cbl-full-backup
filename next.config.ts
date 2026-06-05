@@ -13,6 +13,10 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "picsum.photos",
       },
+      {
+        protocol: "https",
+        hostname: "coppolabrothersllc.com",
+      },
     ],
   },
   // Recommended for ultra-luxury brand — clean URLs and performance

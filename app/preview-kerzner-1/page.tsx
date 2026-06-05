@@ -116,16 +116,18 @@ export default function PreviewKerzner1() {
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
             {[
-              { name: "Frank R. Coppola, III", title: "Founder", img: "/images/kerzner-previews/22.jpg" },
-              { name: "Paul Cronin", title: "Partner & CFO", img: "/images/kerzner-previews/27.jpg" },
-              { name: "Al Zichella", title: "Director, Offshore Development", img: "/images/kerzner-previews/28.jpg" },
-              { name: "Kan K. Devnani", title: "CTO", img: "/images/kerzner-previews/4.jpg" },
-              { name: "Gregory Stouffer", title: "Director, Capital Markets", img: "/images/kerzner-previews/8.jpg" },
+              { name: "Frank R. Coppola, III", title: "Founder", img: "/images/team/frank-coppola.jpg" },
+              { name: "Paul Cronin", title: "Partner & CFO", img: "/images/team/paul-cronin.jpg" },
+              { name: "Al Zichella", title: "Director, Offshore Development", img: "/images/team/al-zichella.jpg" },
+              { name: "Kan K. Devnani", title: "CTO", img: "/images/team/kan-devnani.jpg" },
+              { name: "Gregory Stouffer", title: "Director, Capital Markets", img: "/images/team/gregory-stouffer.jpg" },
             ].map((member, i) => (
               <div key={i} className="text-center">
                 <div className="mx-auto mb-5 w-28 h-28 rounded-full overflow-hidden border border-[#EDE8E0]">
                   <img src={member.img} alt={member.name} className="w-full h-full object-cover" />
-                  {/* Replace with Grok Imagine image: Professional executive headshot of a distinguished leader, calm confident presence, high-end luxury brand portrait */}
+                  {/* TODO: Replace with real professional headshot.
+                     Place all leadership headshots in: public/images/team/
+                     Filenames: frank-coppola.jpg, paul-cronin.jpg, al-zichella.jpg, kan-devnani.jpg, gregory-stouffer.jpg */}
                 </div>
                 <div className="font-serif text-xl tracking-tight">{member.name}</div>
                 <div className="text-xs tracking-[1.5px] text-[var(--cb-gold)] mt-1">{member.title}</div>

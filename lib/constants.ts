@@ -3,7 +3,7 @@
  * Single source of truth for navigation, colors, division content, and metadata.
  * 
  * This file reflects the Ultra-Luxury 2026 refresh:
- * - Division formerly known as "Contractors Gone Wild" is now "Legacy Resolution"
+ * - Division formerly known as "Legacy Resolution" is now "Owner's Representation"
  * - All copy is professional, neutral, and free of accusatory language
  * - Design direction: Hilton LXR / Rosewood Hotels / Six Senses cinematic luxury
  * 
@@ -26,28 +26,16 @@ export const BRAND = {
 
 export const NAV_LINKS = [
   { href: "/", label: "Home" },
-  { href: "/legacy-resolution", label: "Legacy Resolution" },
+  { href: "/owners-representation", label: "Owner's Representation" },
   { href: "/construction-management", label: "Construction Management" },
   { href: "/ultra-luxury-development", label: "Ultra-Luxury Development" },
-  { href: "/about", label: "About" },
-  { href: "/gallery", label: "Gallery" },
+  { href: "/about", label: "Meet the Team" },
+  { href: "/our-reputation", label: "Our Reputation" },
 ] as const;
 
 export type Division = typeof DIVISIONS[number];
 
 export const DIVISIONS = [
-  {
-    id: "legacy",
-    slug: "legacy-resolution",
-    title: "Legacy Resolution",
-    shortTitle: "Legacy Resolution",
-    subtitle: "Resolution for complex situations.",
-    description: "We step into challenging projects — large or small — and deliver resolution with precision, accountability, and exceptional outcomes for discerning clients.",
-    longDescription: "When projects encounter significant obstacles, we provide the expertise and stewardship required to restore order, protect value, and achieve results that exceed expectations. Quiet confidence. Uncompromising standards.",
-    href: "/legacy-resolution",
-    accent: BRAND.primaryRed,
-    ctaLabel: "Begin a Conversation",
-  },
   {
     id: "cm",
     slug: "construction-management",
@@ -72,11 +60,23 @@ export const DIVISIONS = [
     accent: BRAND.gold,
     ctaLabel: "Explore the Vision",
   },
+  {
+    id: "owners",
+    slug: "owners-representation",
+    title: "Owner's Representation",
+    shortTitle: "Owner's Representation",
+    subtitle: "Trusted advisory for complex situations.",
+    description: "We step in when projects lose direction, bringing clarity, authority, and the expertise needed to restore momentum and protect value.",
+    longDescription: "We act as a single point of contact for owners, ensuring their vision is realized. Whether a project has gone off course or requires specialized oversight, we bring high-agency problem-solving to complex situations.",
+    href: "/owners-representation",
+    accent: BRAND.primaryRed,
+    ctaLabel: "Discuss Your Project",
+  },
 ] as const;
 
 export const CONTACT_INFO = {
-  email: "studio@coppolabrothers.com",
-  phone: "+1 (561) 555-0182", // Placeholder — update with real
+  email: "info@coppolabrothersllc.com",
+  phone: "(908) 566-7262",
   address: "Palm Beach, Florida",
   hours: "By Appointment Only",
 } as const;

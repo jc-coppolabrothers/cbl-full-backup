@@ -106,7 +106,7 @@ export default function ContactPage() {
               <input {...register("phone")} placeholder="Phone Number (optional)" className="luxury-input" />
               <select {...register("division")} className="luxury-input">
                 <option value="general">General Inquiry</option>
-                <option value="legacy">Legacy Resolution</option>
+                <option value="owners">Owner's Representation</option>
                 <option value="construction">Construction Management</option>
                 <option value="ultra-luxury">Ultra-Luxury Development</option>
               </select>

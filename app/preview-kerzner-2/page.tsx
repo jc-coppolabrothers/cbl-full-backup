@@ -113,13 +113,14 @@ export default function PreviewKerzner2() {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {[
-            { name: "Frank R. Coppola, III", title: "Founder", img: "/images/kerzner-previews/22.jpg" },
-            { name: "Paul Cronin", title: "Partner & CFO", img: "/images/kerzner-previews/27.jpg" },
-            { name: "Al Zichella", title: "Director, Offshore Development", img: "/images/kerzner-previews/28.jpg" },
+            { name: "Frank R. Coppola, III", title: "Founder", img: "/images/team/frank-coppola.jpg" },
+            { name: "Paul Cronin", title: "Partner & CFO", img: "/images/team/paul-cronin.jpg" },
+            { name: "Al Zichella", title: "Director, Offshore Development", img: "/images/team/al-zichella.jpg" },
           ].map((m, i) => (
             <div key={i} className="flex gap-5">
               <div className="w-20 h-20 rounded-2xl overflow-hidden border border-[#EDE8E0] flex-shrink-0">
                 <img src={m.img} alt={m.name} className="w-full h-full object-cover" />
+                {/* TODO: Use real headshot from public/images/team/ */}
               </div>
               <div>
                 <div className="font-serif text-xl tracking-tight">{m.name}</div>

@@ -131,7 +131,7 @@ export function HeroVideoMontage() {
                   }}
                 >
                   <video
-                    ref={(el) => (videoRefs.current[index] = el)}
+                    ref={(el) => { videoRefs.current[index] = el; }}
                     src={video.src}
                     className="absolute inset-0 w-full h-full min-h-full min-w-full object-cover"
                     autoPlay
