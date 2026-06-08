@@ -42,7 +42,7 @@ export const DIVISIONS = [
     title: "Construction Management",
     shortTitle: "Construction Management",
     subtitle: "Mastery in every detail.",
-    description: "Luxury home renovations, complete renovations, historic preservations, and thoughtful repositioning executed with obsessive precision and craftsmanship.",
+    description: "Luxury home renovations, complete renovations, historic preservations and thoughtful repositioning executed with obsessive precision and craftsmanship.",
     longDescription: "From historic estates to contemporary sanctuaries, we deliver renovations of uncompromising quality. Every material, every joint, every finish — considered with care.",
     href: "/construction-management",
     accent: BRAND.primaryNavy,
@@ -66,8 +66,8 @@ export const DIVISIONS = [
     title: "Owner's Representation",
     shortTitle: "Owner's Representation",
     subtitle: "Trusted advisory for complex situations.",
-    description: "We step in when projects lose direction, bringing clarity, authority, and the expertise needed to restore momentum and protect value.",
-    longDescription: "We act as a single point of contact for owners, ensuring their vision is realized. Whether a project has gone off course or requires specialized oversight, we bring high-agency problem-solving to complex situations.",
+    description: "Resolving projects losing direction, bringing clarity, authority and the expertise needed to restore momentum and protect value.",
+    longDescription: "We act as a single point of contact for owners, ensuring their vision is realized. Whether a project has gone off course we bring high-agency problem-solving to complex situations.",
     href: "/owners-representation",
     accent: BRAND.primaryRed,
     ctaLabel: "Discuss Your Project",
@@ -76,17 +76,17 @@ export const DIVISIONS = [
 
 export const CONTACT_INFO = {
   email: "info@coppolabrothersllc.com",
-  phone: "(908) 566-7262",
-  address: "Palm Beach, Florida",
+  phone: "(908) 391-8809",
+  address: "West Palm Beach, Florida",
   hours: "By Appointment Only",
 } as const;
 
 // Exact state licenses (display prominently across the site)
 export const LICENSES = [
-  "FL C.B.C. #1263158",
-  "FL C.R.C. #CCC1333895",
-  "NJ H.I.C. #13VH01047400",
-  "NC Lic. #83774",
+  "FL CBC #1263158",
+  "CCC #1333895",
+  "NJ HIC #13VH01047400",
+  "NC LIC #8377",
 ] as const;
 
 // Social links (refined placement in footer and contact)
@@ -98,6 +98,6 @@ export const SOCIAL_LINKS = [
 // SEO & Social (update these with real values)
 export const SEO = {
   title: "Coppola Brothers LLC | Ultra-Luxury Construction & Development",
-  description: "Understated elegance. Exceptional outcomes. Coppola Brothers delivers transformative construction management, resolution for complex projects, and ultra-luxury development for the global elite.",
+  description: "Understated elegance. Exceptional outcomes. Coppola Brothers delivers transformative construction management, resolution for complex projects and ultra-luxury development for the global elite.",
   ogImage: "/images/hero/og-image.jpg", // Create this later
 } as const;

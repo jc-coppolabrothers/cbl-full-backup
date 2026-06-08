@@ -38,14 +38,14 @@ const projects: Project[] = [
     id: 2,
     title: "2022 Award of Excellence – Best Historic Renovation",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/AOE-2022-Award-Metro-1.png",
-    description: "Coppola Brothers LLC, holds a certificate for historic renovations through the NJ Public Works Contractor program enabling them to bid on a project at the famous Red Mill Museum Village. The Red Mill was built in 1810 and used for wool processing, grinding feed, flour, and stone plaster, and later added an adjacent quarry to the property. In 1860, a two-family tenant house was added to the property to house quarry workers. The challenge was to renovate this 162 year-old historic structure back to its original specifications. This project was under scrutiny by the Executive Director of the Red Mill Paul Muir (also the mayor of a neighboring town). Muir states “This home preserves the stories of those who have been lost to time, the homes of the well known and wealthy still exist, this house is a rare opportunity to share the home and story of the workers who sustained the region for many years.” Also supervising were the the Red Mill board of directors, the Red Mill’s Curator of Collections Elizabeth Cole, town construction and code officials, historic architect, Michael Margulies of Eclectic Architecture, and Planner Haley McAlpine from the New Jersey Historic Trust who funded the project through a capital grant. Coppola Brothers recently received the Award of Excellence from Metropolitan Builders and Contractors Association of New Jersey for “Best Historical Renovation” for this project!",
+    description: "Coppola Brothers LLC, holds a certificate for historic renovations through the NJ Public Works Contractor program enabling them to bid on a project at the famous Red Mill Museum Village. The Red Mill was built in 1810 and used for wool processing, grinding feed, flour and stone plaster and later added an adjacent quarry to the property. In 1860, a two-family tenant house was added to the property to house quarry workers. The challenge was to renovate this 162 year-old historic structure back to its original specifications. This project was under scrutiny by the Executive Director of the Red Mill Paul Muir (also the mayor of a neighboring town). Muir states “This home preserves the stories of those who have been lost to time, the homes of the well known and wealthy still exist, this house is a rare opportunity to share the home and story of the workers who sustained the region for many years.” Also supervising were the the Red Mill board of directors, the Red Mill’s Curator of Collections Elizabeth Cole, town construction and code officials, historic architect, Michael Margulies of Eclectic Architecture and Planner Haley McAlpine from the New Jersey Historic Trust who funded the project through a capital grant. Coppola Brothers recently received the Award of Excellence from Metropolitan Builders and Contractors Association of New Jersey for “Best Historical Renovation” for this project!",
     organization: "Metropolitan Builders and Contractors Association of New Jersey",
   },
   {
     id: 3,
     title: "2022 Award of Excellence – Best Commercial Renovation",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/AOE-2022-Award-Metro-1.png",
-    description: "Coppola Brothers LLC, recently won Metropolitan Builders and Contractors Association of New Jersey’s (Metro) Award of Excellence for the “Best Commercial Renovation” for its project at Quantum Wellness in Bedminster, New Jersey. Quantum Wellness is owned by Ken Kaplan, his center helps individuals to relax their mind and body through different experiences such as flotation therapy, Reiki healing, acupressure, massage & reflexology therapy, Vinyasa Yoga, Infared sauna and Cryo therapy and Workshops designed to offer practical lasting solutions to business and personal issues. Coppola Brothers was called to complete this project as a result of a contractor who failed to meet quality standards and retain budget control. As a bonded and bank validated builder, Coppola Brothers was able to facilitate a revised construction loan and coordinate new as-built architectural plans. After months of cleaning up from the prior contractor, Coppola Brothers met with an additional challenge after owner, Ken Kaplan, fired the original architect. Coppola Brothers brought in Kenneth Fox of Fox Architectural Design to bring the job across the finish line. Our construction work speaks for itself, however, the company is proud of the personal friendships that were made with the owner, the owner’s staff, and all involved from Coppola Brothers.",
+    description: "Coppola Brothers LLC, recently won Metropolitan Builders and Contractors Association of New Jersey’s (Metro) Award of Excellence for the “Best Commercial Renovation” for its project at Quantum Wellness in Bedminster, New Jersey. Quantum Wellness is owned by Ken Kaplan, his center helps individuals to relax their mind and body through different experiences such as flotation therapy, Reiki healing, acupressure, massage & reflexology therapy, Vinyasa Yoga, Infared sauna and Cryo therapy and Workshops designed to offer practical lasting solutions to business and personal issues. Coppola Brothers was called to complete this project as a result of a contractor who failed to meet quality standards and retain budget control. As a bonded and bank validated builder, Coppola Brothers was able to facilitate a revised construction loan and coordinate new as-built architectural plans. After months of cleaning up from the prior contractor, Coppola Brothers met with an additional challenge after owner, Ken Kaplan, fired the original architect. Coppola Brothers brought in Kenneth Fox of Fox Architectural Design to bring the job across the finish line. Our construction work speaks for itself, however, the company is proud of the personal friendships that were made with the owner, the owner’s staff and all involved from Coppola Brothers.",
     organization: "Metropolitan Builders and Contractors Association of New Jersey",
   },
   {
@@ -59,7 +59,7 @@ const projects: Project[] = [
     id: 5,
     title: "2020 Gold Prism Award – Overall Renovation $125K – $325K",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/PRISM_Gold_Winner-01.jpg",
-    description: "Gold Coast Builders Association – Florida The homeowners, the Nordstrom’s, residing in West Palm Beach, requested an open floor plan for a kitchen that combined elegance with functionality, and a barrier-free environment. The ideal new space had to combine a kitchen, laundry, dining room and casual eating area to encompass the breath-taking views of the surrounding area. The master bath would need to feature a barrier-free shower and custom cabinetry to match the owner’s couture taste. The kitchen construction craftsmanship chosen was traditional, with maple cabinetry, level-floor granite, and stainless steel appliances. Special features in this project were a hidden laundry room, couture cabinetry, hand-made tile and a barrier free shower in the bathroom. A portion of the project in the kitchen, required removing a bearing wall that supported the original construction, and a previous renovation proved to be a unique challenge. Coppola Brothers created temporary supports to remove an existing wall and inserting new steel beams. The end result transformed the central part of the house from a fractured, impractical, three separate-room setting into one functional, barrier-free, exquisite open-air living space.",
+    description: "Gold Coast Builders Association – Florida The homeowners, the Nordstrom’s, residing in West Palm Beach, requested an open floor plan for a kitchen that combined elegance with functionality, and a barrier-free environment. The ideal new space had to combine a kitchen, laundry, dining room and casual eating area to encompass the breath-taking views of the surrounding area. The master bath would need to feature a barrier-free shower and custom cabinetry to match the owner’s couture taste. The kitchen construction craftsmanship chosen was traditional, with maple cabinetry, level-floor granite and stainless steel appliances. Special features in this project were a hidden laundry room, couture cabinetry, hand-made tile and a barrier free shower in the bathroom. A portion of the project in the kitchen, required removing a bearing wall that supported the original construction and a previous renovation proved to be a unique challenge. Coppola Brothers created temporary supports to remove an existing wall and inserting new steel beams. The end result transformed the central part of the house from a fractured, impractical, three separate-room setting into one functional, barrier-free, exquisite open-air living space.",
     organization: "Gold Coast Builders Association – Florida",
   },
   {
@@ -123,45 +123,157 @@ const projects: Project[] = [
 const awards: Award[] = [
   {
     id: 1,
-    title: "2023 Remodeler of the Year",
-    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/2017-GCBA-logo-final-REDUCED-SIZE-Copy.jpg",
-    organization: "Gold Coast Builders Association of Florida",
-    description: "Remodeler of the Year award recognizing outstanding contributions and leadership in the industry.",
+    title: "2026 Founders Award",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/metro-builders-logo.jpg",
+    organization: "Metropolitan Builders & Contractors Association of New Jersey",
+    description: "Founders Award from the Metropolitan Builders & Contractors Association of New Jersey.",
   },
   {
     id: 2,
-    title: "2023 Remodeler of the Year",
-    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/metro-builders-logo.jpg",
-    organization: "Metropolitan Builders and Contractors Association of New Jersey",
-    description: "Remodeler of the Year award for excellence in building and contracting.",
+    title: "2025 Gold Prism Award - Overall Renovation $1,000,000+",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/PRISM_Gold_Winner-01.jpg",
+    organization: "Gold Coast Builders Association of Florida",
+    description: "Gold Prism Award for Overall Renovation $1,000,000+ from the Gold Coast Builders Association of Florida.",
   },
   {
     id: 3,
-    title: "Remodeler of the Year",
+    title: "2024 Eagle Award",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/New-FHBA-Logo-Final-1.1.png",
+    organization: "Florida Home Builders Association",
+    description: "Eagle Award from the Florida Home Builders Association.",
+  },
+  {
+    id: 4,
+    title: "2023 Remodeler of the Year",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/New-FHBA-Logo-Final-1.1.png",
     organization: "Florida Home Builders Association",
     description: "Remodeler of the Year award from the Florida Home Builders Association.",
   },
   {
-    id: 4,
-    title: "2021 Chad Montalvo - Project Manager of the Year",
-    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/PRISM_Silver_Winner-01-e1599061363705-567x1024.jpg",
-    organization: "Gold Coast Builders Association of Florida",
-    description: "Project Manager of the Year award for exceptional project management in 2021.",
-  },
-  {
     id: 5,
-    title: "2021 Digital Marketing & Advertising",
-    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/PRISM_Silver_Winner-01-e1599061363705-567x1024.jpg",
-    organization: "Gold Coast Builders Association of Florida",
-    description: "Digital Marketing & Advertising award for outstanding online presence and marketing in 2021.",
+    title: "2023 Award of Excellence - Best Historic Renovation",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/AOE-2022-Award-Metro-1.png",
+    organization: "Metropolitan Builders & Contractors Association of New Jersey",
+    description: "Award of Excellence for Best Historic Renovation from the Metropolitan Builders & Contractors Association of New Jersey.",
   },
   {
     id: 6,
+    title: "2022 Builder of the Year",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/metro-builders-logo.jpg",
+    organization: "Metropolitan Builders & Contractors Association of New Jersey",
+    description: "Builder of the Year award from the Metropolitan Builders & Contractors Association of New Jersey.",
+  },
+  {
+    id: 7,
+    title: "2022 Award of Excellence - Best Historic Renovation",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/AOE-2022-Award-Metro-1.png",
+    organization: "Metropolitan Builders and Contractors Association of New Jersey",
+    description: "Award of Excellence for Best Historic Renovation from the Metropolitan Builders and Contractors Association of New Jersey.",
+  },
+  {
+    id: 8,
+    title: "2022 Award of Excellence - Best Commercial Renovation",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/AOE-2022-Award-Metro-1.png",
+    organization: "Metropolitan Builders and Contractors Association of New Jersey",
+    description: "Award of Excellence for Best Commercial Renovation from the Metropolitan Builders and Contractors Association of New Jersey.",
+  },
+  {
+    id: 9,
+    title: "2021 Spirit Award",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/2017-GCBA-logo-final-REDUCED-SIZE-Copy.jpg",
+    organization: "Gold Coast Builders Association of Florida",
+    description: "Spirit Award from the Gold Coast Builders Association of Florida.",
+  },
+  {
+    id: 10,
+    title: "2021 Silver Prism Award - Project Manager of the Year",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/PRISM_Silver_Winner-01-e1599061363705-567x1024.jpg",
+    organization: "Gold Coast Builders Association of Florida",
+    description: "Silver Prism Award for Project Manager of the Year from the Gold Coast Builders Association of Florida.",
+  },
+  {
+    id: 11,
+    title: "2021 Awards Of Excellence - Best Accessory Building Renovation",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/unnamed-1.jpg",
+    organization: "Metropolitan Builders and Contractors Association",
+    description: "Award of Excellence for Best Accessory Building Renovation from the Metropolitan Builders and Contractors Association.",
+  },
+  {
+    id: 12,
+    title: "2020 Gold Prism Award - Overall Renovation $125K – $325K",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/PRISM_Gold_Winner-01.jpg",
+    organization: "Gold Coast Builders Association of Florida",
+    description: "Gold Prism Award for Overall Renovation $125K – $325K from the Gold Coast Builders Association of Florida.",
+  },
+  {
+    id: 13,
+    title: "2020 Silver Prism Award - Dream Kitchen $125K – $325K",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/PRISM_Silver_Winner-01-e1599061363705-567x1024.jpg",
+    organization: "Gold Coast Builders Association of Florida",
+    description: "Silver Prism Award for Dream Kitchen $125K – $325K from the Gold Coast Builders Association of Florida.",
+  },
+  {
+    id: 14,
+    title: "2020 Outstanding Industry Contribution",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/metro-builders-logo.jpg",
+    organization: "Metropolitan Builders & Contractors Association of New Jersey",
+    description: "Outstanding Industry Contribution award from the Metropolitan Builders & Contractors Association of New Jersey.",
+  },
+  {
+    id: 15,
+    title: "2020 Awards of Excellence - Best Deck or Patio",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/unnamed-2-797x1024.jpg",
+    organization: "Metropolitan Builders & Contractors Association of New Jersey",
+    description: "Award of Excellence for Best Deck or Patio from the Metropolitan Builders & Contractors Association of New Jersey.",
+  },
+  {
+    id: 16,
+    title: "2020 Award of Excellence - Best Commercial Renovation $500K – $1M",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/unnamed-2-797x1024.jpg",
+    organization: "Metropolitan Builders and Contractors Association of New Jersey",
+    description: "Award of Excellence for Best Commercial Renovation $500K – $1M from the Metropolitan Builders and Contractors Association of New Jersey.",
+  },
+  {
+    id: 17,
+    title: "2019 Awards of Excellence - Best Remodeled Kitchen Over $150K",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/AOE_2019_Year_Winner_Color.jpg",
+    organization: "Metropolitan Builders & Contractors Association of New Jersey",
+    description: "Award of Excellence for Best Remodeled Kitchen Over $150K from the Metropolitan Builders & Contractors Association of New Jersey.",
+  },
+  {
+    id: 18,
     title: "2018 Remodeler of the Year",
-    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/NAHB-logo-edit.png",
-    organization: "National Association of Home Builders",
-    description: "Remodeler of the Year award from the National Association of Home Builders.",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/WinnerLogo-AOE_2018_Winner_Color-797x1024.png",
+    organization: "Metropolitan Builders & Contractors Association of New Jersey",
+    description: "Remodeler of the Year award from the Metropolitan Builders & Contractors Association of New Jersey.",
+  },
+  {
+    id: 19,
+    title: "2018 Awards of Excellence - Best Design & Function of Specialty Room",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/2017-award.jpg",
+    organization: "Metropolitan Builders & Contractors Association of New Jersey",
+    description: "Award of Excellence for Best Design & Function of Specialty Room from the Metropolitan Builders & Contractors Association of New Jersey.",
+  },
+  {
+    id: 20,
+    title: "2017 Awards of Excellence - Best Residential Addition/Alteration $150K – $250K",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/2017-award.jpg",
+    organization: "Metropolitan Builders & Contractors Association of New Jersey",
+    description: "Award of Excellence for Best Residential Addition/Alteration $150K – $250K from the Metropolitan Builders & Contractors Association of New Jersey.",
+  },
+  {
+    id: 21,
+    title: "2017 Awards of Excellence - Best Residential Addition or Renovation $500K – $750K",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/2017-award.jpg",
+    organization: "Metropolitan Builders & Contractors Association of New Jersey",
+    description: "Award of Excellence for Best Residential Addition or Renovation $500K – $750K from the Metropolitan Builders & Contractors Association of New Jersey.",
+  },
+  {
+    id: 22,
+    title: "2016 Awards of Excellence - Best Historic Residential Renovation",
+    image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/2016-Award.jpg",
+    organization: "Metropolitan Builders & Contractors Association of New Jersey",
+    description: "Award of Excellence for Best Historic Residential Renovation from the Metropolitan Builders & Contractors Association of New Jersey.",
   },
 ];
 
@@ -186,9 +298,9 @@ const certifications: CertOrPartner[] = [
   },
   {
     id: 5,
-    title: "Florida Master Builder",
+    title: "Florida Certified Master Builder",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/fcmb_-_builder_cert_logo.png",
-    description: "Certified Florida Master Builder, recognizing the highest standards of professionalism and expertise.",
+    description: "Florida Certified Master Builder, recognizing the highest standards of professionalism and expertise.",
   },
 ];
 
@@ -250,55 +362,14 @@ export default function OurReputationContent() {
       <div className="max-w-6xl mx-auto px-6 pt-16 pb-8">
         <div className="text-center mb-12">
           <div className="uppercase tracking-[4px] text-xs text-[var(--cb-gold)] mb-3">A RECORD OF EXCELLENCE</div>
-          <h1 className="font-serif text-6xl tracking-[-2.5px]">Our Reputation</h1>
-          <p className="mt-4 text-[var(--cb-text-muted)] max-w-2xl mx-auto text-lg">
-            Projects, recognition, and relationships that speak to the standard we maintain for every client.
-          </p>
+          <h1 className="font-serif text-6xl tracking-[-2.5px]">Our Reputation is the standard</h1>
         </div>
       </div>
 
-      {/* Section 1: Featured Projects */}
+      {/* Our Awards */}
       <div className="border-t border-[#EDE8E0] py-16">
         <div className="max-w-6xl mx-auto px-6">
-          <SectionHeading 
-            eyebrow="Featured Projects" 
-            title="Work that defines us" 
-            description="A curated selection of award-winning and notable projects from our portfolio."
-            align="center"
-          />
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 mt-12">
-            {projects.map((project) => (
-              <div
-                key={project.id}
-                onClick={() => openModal(project, "project")}
-                className="group cursor-pointer overflow-hidden rounded-2xl border border-[#EDE8E0] bg-white transition-all hover:border-[var(--cb-gold)] hover:shadow-lg"
-              >
-                <div className="aspect-[4/3] overflow-hidden bg-[#F5F2ED]">
-                  <img
-                    src={project.image}
-                    alt={project.title}
-                    className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
-                  />
-                </div>
-                <div className="p-5">
-                  <div className="font-serif text-xl tracking-tight text-balance mb-1">{project.title}</div>
-                  <div className="text-sm text-[var(--cb-gold)] tracking-[1px]">{project.organization}</div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-
-      {/* Section 2: Our Awards */}
-      <div className="border-t border-[#EDE8E0] py-16">
-        <div className="max-w-6xl mx-auto px-6">
-          <SectionHeading 
-            eyebrow="Our Awards" 
-            title="Recognition for excellence" 
-            description="Awards that reflect our commitment to craftsmanship and client service."
-            align="center"
-          />
+          <div className="uppercase tracking-[3px] text-xs text-[var(--cb-gold)] mb-3 text-center">OUR AWARDS</div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
             {awards.map((award) => (
               <div
@@ -326,12 +397,7 @@ export default function OurReputationContent() {
       {/* Section 3: Our Certifications */}
       <div className="border-t border-[#EDE8E0] py-16">
         <div className="max-w-6xl mx-auto px-6">
-          <SectionHeading 
-            eyebrow="Our Certifications" 
-            title="Licensed. Certified. Proven." 
-            description="Official credentials that underpin our work across multiple states."
-            align="center"
-          />
+          <div className="uppercase tracking-[3px] text-xs text-[var(--cb-gold)] mb-3 text-center">Our Certifications</div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
             {certifications.map((cert, index) => (
               <div
@@ -362,12 +428,7 @@ export default function OurReputationContent() {
       {/* Section 4: Our Partnerships */}
       <div className="border-t border-[#EDE8E0] py-16">
         <div className="max-w-6xl mx-auto px-6">
-          <SectionHeading 
-            eyebrow="Our Partnerships" 
-            title="Industry relationships" 
-            description="Memberships and affiliations that reflect our standing in the building community."
-            align="center"
-          />
+          <div className="uppercase tracking-[3px] text-xs text-[var(--cb-gold)] mb-3 text-center">Our Partnerships</div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
             {partnerships.map((partner) => (
               <div

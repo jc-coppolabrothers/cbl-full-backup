@@ -108,7 +108,7 @@ export default function ContractorsGoneWildPage() {
       <div className="max-w-xl mx-auto px-6 py-20 text-center">
         <p className="text-sm tracking-[2px] text-[var(--cb-text-muted)] mb-3">YOUR SITUATION IS NOT HOPELESS</p>
         <h2 className="font-serif text-5xl tracking-[-1px] mb-6">Tell us what happened.</h2>
-        <ElegantButton href="/contact" variant="cgw" className="mx-auto">Speak with Our Recovery Team</ElegantButton>
+        <ElegantButton href="/contact" variant="cgw" className="mx-auto">Begin the Conversation</ElegantButton>
       </div>
     </div>
   );

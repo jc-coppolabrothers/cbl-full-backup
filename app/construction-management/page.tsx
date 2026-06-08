@@ -14,8 +14,8 @@ import Link from "next/link";
  */
 
 export const metadata: Metadata = {
-  title: "Construction Management | Advisor & Constructor to the Owner",
-  description: "Coppola Brothers provides construction management as your trusted advisor and constructor. Transparent, service-based partnerships for luxury residential remodeling and complex projects of the highest caliber.",
+  title: "Construction Management | Advisor & Contractor to the Owner",
+  description: "Coppola Brothers provides construction management as your trusted advisor and contractor. Transparent, service-based partnerships for luxury residential remodeling and complex projects of the highest caliber.",
 };
 
 export default function ConstructionManagementPage() {
@@ -33,7 +33,7 @@ export default function ConstructionManagementPage() {
           <div className="uppercase text-xs tracking-[4px] text-[var(--cb-gold)] mb-3">CONSTRUCTION MANAGEMENT</div>
           <h1 className="font-serif text-6xl md:text-7xl tracking-[-2.8px] mb-8">Construction<br />Management</h1>
           <p className="max-w-3xl text-2xl tracking-[-0.3px] text-white/95 text-balance">
-            We serve as a trusted extension of the owner’s team, bringing the perspective of an advisor and the accountability of a constructor. Our work is reserved for clients who expect extraordinary results and understand that true quality is delivered through experience, transparency, and an unwavering attention to detail.
+            We serve as a trusted extension of the owner’s team, bringing the perspective of an advisor and the accountability of a contractor. Our work is reserved for clients who expect extraordinary results and understand that true quality is delivered through experience, transparency and an unwavering attention to detail.
           </p>
         </div>
       </div>
@@ -48,10 +48,10 @@ export default function ConstructionManagementPage() {
             />
             <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 space-y-6 text-[17px] leading-relaxed">
               <p>
-                Our engagements are built on a cost-plus foundation with complete open-book visibility. Every cost is documented, every schedule is shared in real time, and every decision is made with the owner’s long-term interests at the center.
+                Our engagements are built on a cost-plus foundation with complete open-book visibility. Every cost is documented, every schedule is shared in real time and every decision is made with the owner’s long-term interests at the center.
               </p>
               <p>
-                We do not compete on the lowest price. Instead, we partner with a select group of discerning clients who value quality, reliability, and peace of mind above all else. This approach allows us to deliver work of exceptional fit and finish while maintaining the clarity and trust that sophisticated clients expect.
+                We do not compete on the lowest price. We partner with a select group of discerning clients who value quality, reliability and peace of mind above all else. This approach allows us to deliver work of exceptional fit and finish while maintaining the clarity and trust that sophisticated clients expect.
               </p>
             </div>
           </div>
@@ -89,13 +89,10 @@ export default function ConstructionManagementPage() {
               />
               <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 space-y-6 text-[17px] leading-relaxed">
                 <p>
-                  Our practice centers on luxury residential remodeling, which represents the majority of our work, along with select complex commercial projects that demand exceptional levels of coordination and craftsmanship.
+                  Our practice centers on luxury residential remodeling along with select complex commercial projects that demand exceptional levels of coordination and craftsmanship.
                 </p>
                 <p>
-                  We are regularly sought after for sensitive historic restorations, full-scale transformations of landmark properties, and sophisticated waterfront estates. We undertake distinctive projects such as luxury restaurants, breweries, and other spaces that require a level of fit and finish well beyond standard construction.
-                </p>
-                <p>
-                  We are engaged when the work requires precision, care, and a management approach that treats every detail as consequential.
+                  We are regularly sought after for sensitive historic restorations, full-scale transformations of landmark properties and sophisticated waterfront estates. We undertake distinctive projects such as luxury restaurants, breweries and other spaces that require a level of fit and finish well beyond standard construction.
                 </p>
               </div>
             </div>
@@ -113,7 +110,7 @@ export default function ConstructionManagementPage() {
             />
             <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 space-y-6 text-[17px] leading-relaxed">
               <p>
-                Our reputation is built on the strength and experience of the people who lead and execute every project. With decades of high-stakes work across demanding residential and commercial environments, our team brings judgment, discipline, and a deep understanding of what it takes to deliver exceptional outcomes.
+                Our reputation is built on the strength and experience of the people who lead and execute every project. With decades of high-stakes work across demanding residential and commercial environments, our team brings judgment, discipline and a deep understanding of what it takes to deliver exceptional outcomes.
               </p>
               <p>
                 We believe that the quality of the people behind the work matters as much as the work itself. This is why we place such importance on the experience and character of those who represent our firm on every project.
@@ -154,7 +151,7 @@ export default function ConstructionManagementPage() {
             {[
               {
                 title: "Transparent Partnership",
-                desc: "Our cost-plus structure provides full visibility into every cost, schedule, and decision. There are no hidden margins and no surprises. This level of transparency creates a foundation of trust that allows owners to focus on the vision rather than the variables.",
+                desc: "Our cost-plus structure provides full visibility into every cost, schedule and decision. There are no hidden margins and no surprises. This level of transparency creates a foundation of trust that allows owners to focus on the vision rather than the variables.",
               },
               {
                 title: "Reputation & Judgement",
@@ -189,11 +186,11 @@ export default function ConstructionManagementPage() {
       <div className="bg-[var(--cb-rich-cream)] py-20">
         <div className="max-w-2xl mx-auto px-6 text-center">
           <div className="uppercase tracking-[3px] text-xs text-[var(--cb-gold)] mb-3">FOR PROJECTS OF CONSEQUENCE</div>
-          <h2 className="font-serif text-5xl tracking-[-1.2px] mb-6 text-[var(--cb-navy)]">Begin the Conversation</h2>
+          <h2 className="font-serif text-5xl tracking-[-1.2px] mb-6 text-[var(--cb-navy)]">Let's explore what's possible when experience, discretion and ambition align.</h2>
           <p className="max-w-md mx-auto text-[var(--cb-text-muted)] mb-10 text-lg">
-            We are selective in the work we undertake. If you are seeking a true partner who shares your commitment to quality, transparency, and exceptional outcomes, we invite you to reach out.
+            We are selective in the work we undertake. If you are seeking a true partner who shares your commitment to quality, transparency and exceptional outcomes, we invite you to reach out.
           </p>
-          <ElegantButton href="/contact" variant="gold">Schedule a Private Consultation</ElegantButton>
+          <ElegantButton href="/contact" variant="gold">Begin the Conversation</ElegantButton>
         </div>
       </div>
     </div>

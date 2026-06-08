@@ -73,7 +73,7 @@ export default function Preview5() {
       </div>
 
       <div className="max-w-lg mx-auto px-6 pb-20 text-center">
-        <p className="text-[15px] text-[var(--cb-text-muted)]">“Coppola Brothers stepped in, organized the entire process, delivered top-notch quality, and acted as true partners.”</p>
+        <p className="text-[15px] text-[var(--cb-text-muted)]">“Coppola Brothers stepped in, organized the entire process, delivered top-notch quality and acted as true partners.”</p>
         <div className="mt-4 text-sm text-[var(--cb-text-muted)]">— Ken Kaplan</div>
       </div>
 

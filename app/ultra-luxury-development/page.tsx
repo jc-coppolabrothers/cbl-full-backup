@@ -46,7 +46,7 @@ export default function UltraLuxuryDevelopmentPage() {
               title="Assembling World-Class Ultra-Luxury Projects" 
             />
             <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 text-[17px] leading-relaxed">
-              <p>Coppola Brothers sits at the center of every ultra-luxury development we pursue. We identify exceptional land, assemble the right capital partners, and bring in the highest-caliber operators. We coordinate and align all critical elements required for a project to succeed at the highest level, treating each development as a collective effort where every participant must perform at their best.</p>
+              <p>Coppola Brothers sits at the center of every ultra-luxury development we pursue. We identify exceptional land, assemble the right capital partners and bring in the highest-caliber operators. We coordinate and align all critical elements required for a project to succeed at the highest level, treating each development as a collective effort where every participant must perform at their best.</p>
             </div>
           </div>
           <div>
@@ -80,7 +80,7 @@ export default function UltraLuxuryDevelopmentPage() {
                 title="Our Team" 
               />
               <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 text-[17px] leading-relaxed">
-                <p>We have built a team with the experience and capability to deliver true ultra-luxury projects. Our leadership brings together expertise in finance, capital markets, offshore operations, and technology, all working in concert toward a single standard of excellence. Our group understands what it takes to move a project from vision to reality at the highest level.</p>
+                <p>We have built a team with the experience and capability to deliver true ultra-luxury projects. Our leadership brings together expertise in finance, capital markets, offshore operations and technology, all working in concert toward a single standard of excellence. Our group understands what it takes to move a project from vision to reality at the highest level.</p>
               </div>
             </div>
           </div>
@@ -109,7 +109,7 @@ export default function UltraLuxuryDevelopmentPage() {
                 title="Partners at the Highest Level" 
               />
               <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 text-[17px] leading-relaxed">
-                <p>Our ultra-luxury development work is designed for equity partners, debt providers, operators, and landowners who are looking to create something of lasting value. We speak the language of capital and understand the importance of alignment across the entire capital stack. We are not building for individual homeowners.</p>
+                <p>Our ultra-luxury development work is designed for equity partners, operators and landowners to create something of lasting value. We serve as the central coordinator of each project, aligning investors and operating partners while managing the full scope of planning, preconstruction, legal, human resources, finance, and production to realize world-class results.</p>
               </div>
             </div>
             <div>
@@ -125,25 +125,15 @@ export default function UltraLuxuryDevelopmentPage() {
         </div>
       </div>
 
-      {/* Our Ambition */}
-      <div className="max-w-5xl mx-auto px-6 py-20 text-center">
-        <SectionHeading 
-          eyebrow="Our Ambition" 
-          title="Setting the Standard on North Caicos" 
-          align="center"
-        />
-        <div className="prose prose-lg max-w-3xl mx-auto text-[var(--cb-text-muted)] mt-6 text-[17px] leading-relaxed">
-          <p>We see an opportunity to become the primary source for ultra-luxury development on North Caicos. The island offers rare, pristine land with extraordinary potential. We are building toward a position where Coppola Brothers is recognized as the team that delivers the highest-caliber projects in this part of the world.</p>
-        </div>
-      </div>
-
-      {/* CTA - kept as is */}
-      <div className="max-w-4xl mx-auto px-6 pb-20">
-        <div className="border border-[#EDE8E0] rounded-3xl p-12 text-center bg-white">
-          <div className="text-[var(--cb-gold)] tracking-[2.5px] text-sm mb-3">FOR QUALIFIED PARTNERS</div>
-          <h2 className="font-serif text-3xl tracking-tight mb-4">Let's create something of lasting significance together.</h2>
-          <p className="text-[var(--cb-text-muted)] mb-8 max-w-md mx-auto">We selectively pursue a small number of extraordinary projects with partners who share our vision.</p>
-          <ElegantButton href="/contact" variant="gold">Inquire About Partnerships</ElegantButton>
+      {/* CTA */}
+      <div className="bg-[var(--cb-rich-cream)] py-20 flex items-center">
+        <div className="max-w-4xl mx-auto px-6">
+          <div className="border border-[#EDE8E0] rounded-3xl p-12 text-center bg-white">
+            <div className="text-[var(--cb-gold)] tracking-[2.5px] text-sm mb-3">FOR QUALIFIED PARTNERS</div>
+            <h2 className="font-serif text-3xl tracking-tight mb-4">Let's create something of lasting significance together.</h2>
+            <p className="text-[var(--cb-text-muted)] mb-8 max-w-md mx-auto">We selectively pursue a small number of extraordinary projects with partners who share our vision.</p>
+            <ElegantButton href="/contact" variant="gold">Inquire About Partnerships</ElegantButton>
+          </div>
         </div>
       </div>
     </div>

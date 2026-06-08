@@ -31,7 +31,7 @@ export default function Preview3() {
           <h3 className="font-serif text-4xl tracking-tight mb-6">Execution at the highest level.</h3>
         </div>
         <div className="text-[var(--cb-text-muted)] text-[15px] leading-relaxed">
-          From complex historic restorations to new ground-up residences on the most exclusive coastlines, our Construction Management practice delivers with the same obsessive attention to detail. Schedule, quality, and discretion are non-negotiable.
+          From complex historic restorations to new ground-up residences on the most exclusive coastlines, our Construction Management practice delivers with the same obsessive attention to detail. Schedule, quality and discretion are non-negotiable.
         </div>
       </div>
 

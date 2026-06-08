@@ -247,7 +247,7 @@ export function HeroMontage() {
             href="/contact"
             className="bg-[#FAF8F4] text-[#041E42] hover:bg-white border-[#FAF8F4] hover:border-white shadow-sm text-xs tracking-[1.5px] px-8 py-3.5"
           >
-            SPEAK WITH OUR TEAM
+            Begin the Conversation
           </ElegantButton>
         </motion.div>
       </div>

@@ -65,7 +65,7 @@ export default function PreviewKerzner2() {
           <div className="uppercase tracking-[4px] text-xs text-[var(--cb-gold)] mb-3">LEGACY RESOLUTION</div>
           <h2 className="font-serif text-5xl tracking-[-1.8px] mb-5">We make the impossible feel inevitable.</h2>
           <p className="text-lg text-[var(--cb-text-muted)] max-w-2xl mb-8">
-            When projects reach a breaking point, we bring the clarity, resources, and resolve to transform crisis into quiet triumph.
+            When projects reach a breaking point, we bring the clarity, resources and resolve to transform crisis into quiet triumph.
           </p>
           <Link href="/legacy-resolution" className="inline-flex items-center justify-center rounded-full border border-[var(--cb-navy)] px-8 py-3 text-sm tracking-[2px] hover:bg-[var(--cb-navy)] hover:text-white transition-colors">
             EXPLORE LEGACY RESOLUTION
@@ -109,7 +109,7 @@ export default function PreviewKerzner2() {
         <div className="mb-10">
           <div className="uppercase tracking-[3px] text-xs text-[var(--cb-gold)] mb-2">THE TEAM</div>
           <h2 className="font-serif text-5xl tracking-[-1.5px]">Those who carry the standard forward.</h2>
-          <p className="text-[var(--cb-text-muted)] mt-3 max-w-md">A leadership group defined by decades of experience, institutional knowledge, and a shared commitment to quiet excellence.</p>
+          <p className="text-[var(--cb-text-muted)] mt-3 max-w-md">A leadership group defined by decades of experience, institutional knowledge and a shared commitment to quiet excellence.</p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {[
@@ -156,14 +156,14 @@ export default function PreviewKerzner2() {
           We approach every inquiry with the same discretion and seriousness with which we approach our work. We welcome the opportunity to listen.
         </p>
         <Link href="/contact" className="inline-flex items-center justify-center rounded-full bg-[var(--cb-navy)] text-white px-8 py-3 text-sm tracking-[2px] hover:bg-[var(--cb-gold)] hover:text-[var(--cb-navy)] transition-colors">
-          BEGIN A PRIVATE CONVERSATION
+          Begin the Conversation
         </Link>
       </div>
 
       {/* 8. Testimonials */}
       <div className="border-t border-[#EDE8E0] py-16">
         <div className="max-w-2xl mx-auto px-6 text-center">
-          <p className="text-xl leading-snug tracking-[-0.2px]">“Coppola Brothers stepped in, organized the entire process, delivered top-notch quality, and acted as true partners. Those types of relationships are rare.”</p>
+          <p className="text-xl leading-snug tracking-[-0.2px]">“Coppola Brothers stepped in, organized the entire process, delivered top-notch quality and acted as true partners. Those types of relationships are rare.”</p>
           <div className="mt-4 text-sm text-[var(--cb-text-muted)]">— Ken Kaplan, Quantum Wellness</div>
         </div>
       </div>

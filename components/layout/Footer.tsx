@@ -46,21 +46,6 @@ export function Footer() {
             <div className="uppercase tracking-[2px] text-xs mb-4 text-white/50">Explore</div>
             <ul className="space-y-2.5 text-[15px] mb-8">
               <li>
-                <Link href="/construction-management" className="hover:text-[var(--cb-gold)] transition-colors">
-                  Construction Management
-                </Link>
-              </li>
-              <li>
-                <Link href="/ultra-luxury-development" className="hover:text-[var(--cb-gold)] transition-colors">
-                  Ultra-Luxury Development
-                </Link>
-              </li>
-              <li>
-                <Link href="/owners-representation" className="hover:text-[var(--cb-gold)] transition-colors">
-                  Owner's Representation
-                </Link>
-              </li>
-              <li>
                 <Link href="/our-reputation" className="hover:text-[var(--cb-gold)] transition-colors">
                   Our Reputation
                 </Link>
@@ -68,6 +53,11 @@ export function Footer() {
               <li>
                 <Link href="/about" className="hover:text-[var(--cb-gold)] transition-colors">
                   Meet the Team
+                </Link>
+              </li>
+              <li>
+                <Link href="/contact" className="hover:text-[var(--cb-gold)] transition-colors">
+                  Begin the Conversation
                 </Link>
               </li>
             </ul>
@@ -96,7 +86,7 @@ export function Footer() {
               </a>
             ))}
             <span className="hidden sm:inline text-white/20">|</span>
-            <span className="text-white/40">{LICENSES[0]} • {LICENSES[1]}</span>
+            <span className="text-white/40">{LICENSES[0]}, {LICENSES[1]} • {LICENSES[2]} • {LICENSES[3]}</span>
           </div>
 
           <div className="flex gap-x-6">

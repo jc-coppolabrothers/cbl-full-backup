@@ -10,7 +10,7 @@ import { Metadata } from "next";
  * Distinct from Construction Management: more spacious, prose-oriented, advisory tone;
  * calm imagery of resolution rather than active construction; Our Approach now uses full-bleed
  * background image with dark overlay and centered white text (matching landing CM hero style);
- * new Impact Projects section highlighting subject matter authority.
+ * Subject Matter Authority section placed directly after the hero, above What We Do.
  * 
  * Generous white space, light backgrounds, refined cards, and clear visual hierarchy.
  * Uses SectionHeading + ElegantButton for site consistency.
@@ -20,7 +20,7 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Owner's Representation | Complex Project Resolution",
-  description: "We step in when projects lose direction. Coppola Brothers provides trusted owner's representation — reactive resolution for projects gone off track and proactive oversight for complex projects — with high-agency problem solving and clear outcomes.",
+  description: "Resolving projects losing direction. Coppola Brothers provides trusted owner's representation — reactive resolution for projects gone off track and proactive oversight for complex projects — with high-agency problem solving and clear outcomes.",
 };
 
 export default function OwnersRepresentationPage() {
@@ -36,8 +36,21 @@ export default function OwnersRepresentationPage() {
         <div className="relative z-10 text-center max-w-3xl px-6">
           <div className="uppercase tracking-[4px] text-xs text-[var(--cb-gold)] mb-4">OWNER'S REPRESENTATION</div>
           <p className="text-3xl md:text-4xl tracking-[-0.5px] text-white/95 text-balance">
-            We step in when projects lose direction.
+            Resolving projects losing direction.
           </p>
+        </div>
+      </div>
+
+      {/* Subject Matter Authority */}
+      <div className="border-t border-[#EDE8E0] py-20">
+        <div className="max-w-5xl mx-auto px-6">
+          <SectionHeading 
+            eyebrow="Impact Projects" 
+            title="Subject Matter Authority" 
+          />
+          <div className="prose prose-lg max-w-3xl mx-auto mt-6 text-[var(--cb-text-muted)] text-[17px] leading-relaxed">
+            <p>We are the subject matter authority in resolving complex construction challenges. We've built our reputation by stepping into complex challenges and delivering leadership, clarity and results. Problems that requires high agency, deep expertise and trusted judgement is where we excel.</p>
+          </div>
         </div>
       </div>
 
@@ -60,8 +73,7 @@ export default function OwnersRepresentationPage() {
                 title="Single Point of Contact" 
               />
               <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 text-[17px] leading-relaxed">
-                <p>We act as a single point of contact for owners, ensuring their vision is realized. Whether a project has gone off course or requires specialized oversight from the beginning, we bring high-agency problem-solving to complex situations.</p>
-                <p>We represent the owner’s interests clearly and effectively, whether the owner is a board of directors, a high-net-worth individual, or a corporate team.</p>
+                <p>We act as a single point of contact for owners, ensuring their vision is realized. Whether a project has gone off course we bring high-agency problem-solving to complex situations. We represent the owner’s interests clearly and effectively, whether the owner is a board of directors, a high-net-worth individual, or a corporate team.</p>
               </div>
             </div>
           </div>
@@ -79,12 +91,12 @@ export default function OwnersRepresentationPage() {
           <div className="bg-white p-10 rounded-2xl border border-[#EDE8E0]">
             <div className="uppercase tracking-[3px] text-xs text-[var(--cb-gold)] mb-3">REACTIVE RESOLUTION</div>
             <h3 className="font-serif text-3xl tracking-tight mb-4">Resolving Projects Gone Off Track</h3>
-            <p className="text-[var(--cb-text-muted)] text-[15px] leading-relaxed">When projects have lost direction or momentum, we step in to diagnose issues and implement practical solutions. Our role is to get things back on track while protecting the owner’s interests and restoring confidence in the outcome.</p>
+            <p className="text-[var(--cb-text-muted)] text-[15px] leading-relaxed">When projects have lost direction or momentum we step in to diagnose issues and implement practical solutions. Our role is to get things back on track while protecting the owner’s interests and restoring confidence in the outcome.</p>
           </div>
           <div className="bg-white p-10 rounded-2xl border border-[#EDE8E0]">
             <div className="uppercase tracking-[3px] text-xs text-[var(--cb-gold)] mb-3">PROACTIVE OVERSIGHT</div>
             <h3 className="font-serif text-3xl tracking-tight mb-4">Oversight for Complex Projects</h3>
-            <p className="text-[var(--cb-text-muted)] text-[15px] leading-relaxed">For highly complex projects, we provide ongoing representation to ensure alignment between the owner’s vision and execution on site from the very beginning. This prevents problems before they arise and keeps the project moving forward with clarity.</p>
+            <p className="text-[var(--cb-text-muted)] text-[15px] leading-relaxed">For highly complex projects we provide ongoing representation to ensure alignment between the owner’s vision and execution on site from the very beginning. This prevents problems before they arise and keeps the project moving forward with clarity.</p>
           </div>
         </div>
       </div>
@@ -94,7 +106,7 @@ export default function OwnersRepresentationPage() {
         <div className="absolute inset-0">
           <img 
             src="/images/owners-representation/approach/collaboration.jpg" 
-            alt="High-quality, cerebral image representing professional collaboration — elegant and understated scene of lawyers, architects, and engineers in a refined meeting setting" 
+            alt="High-quality, cerebral image representing professional collaboration — elegant and understated scene of lawyers, architects and engineers in a refined meeting setting" 
             className="w-full h-full object-cover" 
           />
         </div>
@@ -103,21 +115,8 @@ export default function OwnersRepresentationPage() {
           <div className="uppercase tracking-[4px] text-xs mb-4 opacity-80">OUR APPROACH</div>
           <h2 className="font-serif text-5xl md:text-6xl tracking-[-2.2px] mb-6">Strategic Problem Solving</h2>
           <p className="text-xl max-w-md mx-auto mb-10 opacity-90">
-            We combine deep construction knowledge with sophisticated communication and administrative skills. We work collaboratively with attorneys, lenders, and other professionals to resolve issues efficiently. Our focus is always on outcomes rather than process.
+            We combine deep construction capabilities with high touch communication and seamless administrative skills, collaborating with attorneys, lenders and other professionals to resolve issues efficiently.
           </p>
-        </div>
-      </div>
-
-      {/* Impact Projects */}
-      <div className="border-t border-[#EDE8E0] py-20">
-        <div className="max-w-5xl mx-auto px-6">
-          <SectionHeading 
-            eyebrow="Impact Projects" 
-            title="Subject Matter Authorities" 
-          />
-          <div className="prose prose-lg max-w-3xl mx-auto mt-6 text-[var(--cb-text-muted)] text-[17px] leading-relaxed">
-            <p>We are recognized as the subject matter authority in resolving complex construction challenges. Our reputation has been built on our ability to step into difficult situations and deliver clarity, leadership, and results. Through impact projects, we have demonstrated our capacity to solve problems that require high agency, deep expertise, and trusted judgment.</p>
-          </div>
         </div>
       </div>
 
@@ -131,8 +130,8 @@ export default function OwnersRepresentationPage() {
                 title="Restoring Momentum and Value" 
               />
               <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 text-[17px] leading-relaxed">
-                <p>Helping clients navigate difficult situations is deeply rewarding. We leverage decades of experience across construction, relationships, and problem-solving to turn challenging projects into successful ones.</p>
-                <p>By stepping in with authority, we help restore momentum, protect long-term value, and give owners the peace of mind they deserve.</p>
+                <p>Helping clients navigate difficult situations is deeply rewarding. We leverage decades of experience across construction, relationships and problem-solving to turn challenging projects into successful ones.</p>
+                <p>By stepping in with authority, we help restore momentum, protect long-term value and give owners the peace of mind they deserve.</p>
               </div>
             </div>
             <div>

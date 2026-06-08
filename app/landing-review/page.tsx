@@ -39,14 +39,14 @@ const previews = [
   {
     number: "06",
     title: "The Art of Discretion",
-    description: "Most atmospheric and cinematic. Poetic, conceptual, and emotionally powerful.",
+    description: "Most atmospheric and cinematic. Poetic, conceptual and emotionally powerful.",
     href: "/preview-6",
   },
   // Kerzner-Inspired Previews (New)
   {
     number: "K1",
     title: "The Quiet Command",
-    description: "Kerzner-style with commanding yet serene presence. Fixed later sections with strong individual taglines and CTAs for Projects, Team, Awards, and Contact.",
+    description: "Kerzner-style with commanding yet serene presence. Fixed later sections with strong individual taglines and CTAs for Projects, Team, Awards and Contact.",
     href: "/preview-kerzner-1",
   },
   {

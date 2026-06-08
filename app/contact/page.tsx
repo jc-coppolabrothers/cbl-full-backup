@@ -62,12 +62,7 @@ export default function ContactPage() {
         <div className="lg:col-span-2">
           <SectionHeading 
             eyebrow="Begin the Conversation" 
-            title={
-              <>
-                We are selective.<br />
-                We are discreet.
-              </>
-            }
+            title="Start a Meaningful Partnership."
           />
 
           <div className="mt-9 space-y-8 text-sm">

@@ -14,7 +14,7 @@ const comparisons = [
     before: "https://images.unsplash.com/photo-1501183638710-8438d3a1a83a?q=80&w=1200",
     after: "https://images.unsplash.com/photo-1600585154340-be6161a56b773?q=85&w=1200",
     title: "Waterfront Estate — West Palm Beach",
-    story: "Complete structural failure after catastrophic contractor abandonment. We stabilized, redesigned, and delivered a timeless sanctuary in 14 months.",
+    story: "Complete structural failure after catastrophic contractor abandonment. We stabilized, redesigned and delivered a timeless sanctuary in 14 months.",
   },
   {
     before: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=1200",

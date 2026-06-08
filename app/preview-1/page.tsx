@@ -35,7 +35,7 @@ export default function Preview1() {
       {/* Minimal Text Block */}
       <div className="max-w-xl mx-auto px-6 py-20 text-center">
         <p className="text-[17px] leading-tight tracking-[-0.2px] text-[var(--cb-text-muted)]">
-          Across Legacy Resolution, Construction Management, and Ultra-Luxury Development, we bring the same standard: precision without noise, excellence without spectacle.
+          Across Legacy Resolution, Construction Management and Ultra-Luxury Development, we bring the same standard: precision without noise, excellence without spectacle.
         </p>
       </div>
 
@@ -98,7 +98,7 @@ export default function Preview1() {
       <div className="max-w-xl mx-auto px-6 py-16 text-center border-t border-[#EDE8E0]">
         <div className="text-[10px] tracking-[3px] text-[var(--cb-gold)] mb-4">RECOGNITION</div>
         <p className="text-[15px] text-[var(--cb-text-muted)] leading-relaxed">
-          Multiple Awards of Excellence from the Metropolitan Builders &amp; Contractors Association of New Jersey, Prism Award recipients, Florida Master Builder, and long-standing leadership roles within the Florida Home Builders Association.
+          Multiple Awards of Excellence from the Metropolitan Builders &amp; Contractors Association of New Jersey, Prism Award recipients, Florida Master Builder and long-standing leadership roles within the Florida Home Builders Association.
         </p>
       </div>
 

@@ -131,10 +131,10 @@ Both pages receive copy polish and visual refinement to match the new luxury sta
 
 ## 9. Licenses (Exact — Display Prominently)
 
-- FL C.B.C. #1263158
-- FL C.R.C. #CCC1333895
-- NJ H.I.C. #13VH01047400
-- NC Lic. #83774
+- FL CBC #1263158
+- CCC #1333895
+- NJ HIC #13VH01047400
+- NC LIC #8377
 
 Locations: Footer, About page, Trust section on homepage, and Contact page.
 

@@ -28,7 +28,7 @@ export default function Preview4() {
       <div className="max-w-4xl mx-auto px-6 py-16">
         <div className="prose prose-lg text-[var(--cb-text-muted)] max-w-2xl">
           <p className="text-xl text-[var(--cb-text-primary)] tracking-[-0.1px]">Legacy Resolution and Construction Management are not separate from Ultra-Luxury Development. They are the same discipline applied at different moments in a property’s life.</p>
-          <p>We protect value when it is threatened. We create value when it does not yet exist. The tools are identical: obsessive attention, deep listening, and the refusal to accept “good enough.”</p>
+          <p>We protect value when it is threatened. We create value when it does not yet exist. The tools are identical: obsessive attention, deep listening and the refusal to accept “good enough.”</p>
         </div>
       </div>
 

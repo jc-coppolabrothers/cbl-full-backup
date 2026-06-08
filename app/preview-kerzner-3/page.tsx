@@ -153,7 +153,7 @@ export default function PreviewKerzner3() {
             Every meaningful project begins with a private conversation. We welcome the opportunity to listen and understand your situation with complete confidentiality.
           </p>
           <Link href="/contact" className="inline-flex items-center justify-center rounded-full bg-[var(--cb-navy)] text-white px-8 py-3 text-sm tracking-[2px] hover:bg-[var(--cb-gold)] hover:text-[var(--cb-navy)] transition-colors">
-            SCHEDULE A PRIVATE CONSULTATION
+            Begin the Conversation
           </Link>
         </div>
       </div>

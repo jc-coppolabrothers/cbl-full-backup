@@ -34,7 +34,7 @@ export default function PreviewKerzner1() {
           <div className="uppercase tracking-[4px] text-xs mb-4 opacity-80">LEGACY RESOLUTION</div>
           <h2 className="font-serif text-5xl md:text-6xl tracking-[-2.2px] mb-6">We restore what others abandon.</h2>
           <p className="text-xl max-w-md mx-auto mb-10 opacity-90">
-            When projects fracture under complexity, we bring the clarity, patience, and expertise to return them to their intended grace.
+            When projects fracture under complexity, we bring the clarity, patience and expertise to return them to their intended grace.
           </p>
           <Link href="/legacy-resolution" className="inline-flex items-center justify-center rounded-full border border-white/70 px-8 py-3 text-sm tracking-[2px] hover:bg-white hover:text-[var(--cb-navy)] transition-colors">
             EXPLORE LEGACY RESOLUTION
@@ -112,7 +112,7 @@ export default function PreviewKerzner1() {
           <div className="text-center mb-12">
             <div className="uppercase tracking-[3.5px] text-xs text-[var(--cb-gold)] mb-3">THE STEWARDS</div>
             <h2 className="font-serif text-5xl tracking-[-1.8px]">A small circle. An unbreakable standard.</h2>
-            <p className="text-[var(--cb-text-muted)] mt-4 max-w-md mx-auto">The leaders who bring decades of experience, discipline, and discretion to every engagement.</p>
+            <p className="text-[var(--cb-text-muted)] mt-4 max-w-md mx-auto">The leaders who bring decades of experience, discipline and discretion to every engagement.</p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
             {[
@@ -147,7 +147,7 @@ export default function PreviewKerzner1() {
         <div className="uppercase tracking-[3.5px] text-xs text-[var(--cb-gold)] mb-4">RECOGNITION</div>
         <h2 className="font-serif text-4xl tracking-[-1.2px] mb-8">A record that speaks for itself.</h2>
         <p className="text-[var(--cb-text-muted)] text-lg leading-relaxed mb-6">
-          Multiple Awards of Excellence from the Metropolitan Builders &amp; Contractors Association of New Jersey, Prism Award recipients, Florida Master Builder, and long-standing leadership roles within the Florida Home Builders Association.
+          Multiple Awards of Excellence from the Metropolitan Builders &amp; Contractors Association of New Jersey, Prism Award recipients, Florida Master Builder and long-standing leadership roles within the Florida Home Builders Association.
         </p>
         <Link href="/about" className="inline-flex items-center justify-center rounded-full border border-[var(--cb-navy)] px-8 py-3 text-sm tracking-[2px] hover:bg-[var(--cb-navy)] hover:text-white transition-colors">
           VIEW FULL CREDENTIALS
@@ -163,7 +163,7 @@ export default function PreviewKerzner1() {
             Every meaningful project begins with a private conversation. We welcome the opportunity to listen and understand your situation with complete confidentiality.
           </p>
           <Link href="/contact" className="inline-flex items-center justify-center rounded-full bg-[var(--cb-navy)] text-white px-8 py-3 text-sm tracking-[2px] hover:bg-[var(--cb-gold)] hover:text-[var(--cb-navy)] transition-colors">
-            SCHEDULE A PRIVATE CONSULTATION
+            Begin the Conversation
           </Link>
         </div>
       </div>
