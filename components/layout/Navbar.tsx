@@ -44,7 +44,7 @@ export function Navbar() {
   const { scrollY } = useScroll();
 
   // Top row smoothly shrinks upward as we scroll (creates "replaced by bottom bar" feeling)
-  // Opacity is kept at 100% (no fade) per request
+  // Remains 100% opaque (no fade on the section itself)
   const topRowHeight = useTransform(scrollY, [0, 640], [85, 0]);
 
   useEffect(() => {
