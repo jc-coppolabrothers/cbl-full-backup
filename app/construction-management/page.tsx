@@ -22,16 +22,15 @@ export default function ConstructionManagementPage() {
   return (
     <div className="bg-[var(--cb-rich-cream)]">
       {/* Hero / Opening Statement */}
-      <div className="relative h-[90vh] flex items-end bg-[var(--cb-navy)] text-white pb-20">
+      <div className="relative h-[90vh] flex items-end bg-[var(--cb-navy)] text-white pb-16">
         <div 
           className="absolute inset-0 bg-cover bg-[50%_65%]" 
           style={{ backgroundImage: "url('/images/construction-management/hero/main.jpg')" }} 
         />
-        {/* Increased hero height to 90vh and adjusted bg-position to 50%_65% so more of the full vertical composition (top of house + intracoastal/water at bottom) is visible at once. Text block kept low with pb-20. */}
+        {/* Increased hero height to 90vh and adjusted bg-position to 50%_65% so more of the full vertical composition (top of house + intracoastal/water at bottom) is visible at once. Text block kept low with pb-16. */}
         <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/20 to-black/45" />
-        <div className="relative max-w-5xl mx-auto px-6 pb-6">
-          <div className="uppercase text-xs tracking-[4px] text-[var(--cb-gold)] mb-3">CONSTRUCTION MANAGEMENT</div>
-          <h1 className="font-serif text-6xl md:text-7xl tracking-[-2.8px] mb-8">Construction<br />Management</h1>
+        <div className="relative max-w-5xl mx-auto px-6 pb-6 text-center">
+          <div className="uppercase text-xs tracking-[4px] opacity-95 mb-6">CONSTRUCTION MANAGEMENT</div>
           <p className="max-w-3xl text-2xl tracking-[-0.3px] text-white/95 text-balance">
             We serve as a trusted extension of the owner’s team, bringing the perspective of an advisor and the accountability of a contractor. Our work is reserved for clients who expect extraordinary results and understand that true quality is delivered through experience, transparency and an unwavering attention to detail.
           </p>
@@ -186,7 +185,7 @@ export default function ConstructionManagementPage() {
       <div className="bg-[var(--cb-rich-cream)] py-20">
         <div className="max-w-2xl mx-auto px-6 text-center">
           <div className="uppercase tracking-[3px] text-xs text-[var(--cb-gold)] mb-3">FOR PROJECTS OF CONSEQUENCE</div>
-          <h2 className="font-serif text-5xl tracking-[-1.2px] mb-6 text-[var(--cb-navy)]">Let's explore what's possible when experience, discretion and ambition align.</h2>
+          <h2 className="text-5xl tracking-[-1.2px] mb-6 text-[var(--cb-navy)]">Let's explore what's possible when experience, discretion and ambition align.</h2>
           <p className="max-w-md mx-auto text-[var(--cb-text-muted)] mb-10 text-lg">
             We are selective in the work we undertake. If you are seeking a true partner who shares your commitment to quality, transparency and exceptional outcomes, we invite you to reach out.
           </p>

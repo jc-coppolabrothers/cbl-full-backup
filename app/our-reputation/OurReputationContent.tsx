@@ -17,6 +17,7 @@ interface Award {
   image: string;
   organization: string;
   description: string;
+  subtitle?: string;
 }
 
 interface CertOrPartner {
@@ -130,7 +131,8 @@ const awards: Award[] = [
   },
   {
     id: 2,
-    title: "2025 Gold Prism Award - Overall Renovation $1,000,000+",
+    title: "2025 Gold Prism Award",
+    subtitle: "Overall Renovation $1,000,000+",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/PRISM_Gold_Winner-01.jpg",
     organization: "Gold Coast Builders Association of Florida",
     description: "Gold Prism Award for Overall Renovation $1,000,000+ from the Gold Coast Builders Association of Florida.",
@@ -151,7 +153,8 @@ const awards: Award[] = [
   },
   {
     id: 5,
-    title: "2023 Award of Excellence - Best Historic Renovation",
+    title: "2023 Award of Excellence",
+    subtitle: "Best Historic Renovation",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/AOE-2022-Award-Metro-1.png",
     organization: "Metropolitan Builders & Contractors Association of New Jersey",
     description: "Award of Excellence for Best Historic Renovation from the Metropolitan Builders & Contractors Association of New Jersey.",
@@ -165,14 +168,16 @@ const awards: Award[] = [
   },
   {
     id: 7,
-    title: "2022 Award of Excellence - Best Historic Renovation",
+    title: "2022 Award of Excellence",
+    subtitle: "Best Historic Renovation",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/AOE-2022-Award-Metro-1.png",
     organization: "Metropolitan Builders and Contractors Association of New Jersey",
     description: "Award of Excellence for Best Historic Renovation from the Metropolitan Builders and Contractors Association of New Jersey.",
   },
   {
     id: 8,
-    title: "2022 Award of Excellence - Best Commercial Renovation",
+    title: "2022 Award of Excellence",
+    subtitle: "Best Commercial Renovation",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/AOE-2022-Award-Metro-1.png",
     organization: "Metropolitan Builders and Contractors Association of New Jersey",
     description: "Award of Excellence for Best Commercial Renovation from the Metropolitan Builders and Contractors Association of New Jersey.",
@@ -186,28 +191,32 @@ const awards: Award[] = [
   },
   {
     id: 10,
-    title: "2021 Silver Prism Award - Project Manager of the Year",
+    title: "2021 Silver Prism Award",
+    subtitle: "Project Manager of the Year",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/PRISM_Silver_Winner-01-e1599061363705-567x1024.jpg",
     organization: "Gold Coast Builders Association of Florida",
     description: "Silver Prism Award for Project Manager of the Year from the Gold Coast Builders Association of Florida.",
   },
   {
     id: 11,
-    title: "2021 Awards Of Excellence - Best Accessory Building Renovation",
+    title: "2021 Awards Of Excellence",
+    subtitle: "Best Accessory Building Renovation",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/unnamed-1.jpg",
     organization: "Metropolitan Builders and Contractors Association",
     description: "Award of Excellence for Best Accessory Building Renovation from the Metropolitan Builders and Contractors Association.",
   },
   {
     id: 12,
-    title: "2020 Gold Prism Award - Overall Renovation $125K – $325K",
+    title: "2020 Gold Prism Award",
+    subtitle: "Overall Renovation $125K – $325K",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/PRISM_Gold_Winner-01.jpg",
     organization: "Gold Coast Builders Association of Florida",
     description: "Gold Prism Award for Overall Renovation $125K – $325K from the Gold Coast Builders Association of Florida.",
   },
   {
     id: 13,
-    title: "2020 Silver Prism Award - Dream Kitchen $125K – $325K",
+    title: "2020 Silver Prism Award",
+    subtitle: "Dream Kitchen $125K – $325K",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/PRISM_Silver_Winner-01-e1599061363705-567x1024.jpg",
     organization: "Gold Coast Builders Association of Florida",
     description: "Silver Prism Award for Dream Kitchen $125K – $325K from the Gold Coast Builders Association of Florida.",
@@ -221,21 +230,24 @@ const awards: Award[] = [
   },
   {
     id: 15,
-    title: "2020 Awards of Excellence - Best Deck or Patio",
+    title: "2020 Awards of Excellence",
+    subtitle: "Best Deck or Patio",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/unnamed-2-797x1024.jpg",
     organization: "Metropolitan Builders & Contractors Association of New Jersey",
     description: "Award of Excellence for Best Deck or Patio from the Metropolitan Builders & Contractors Association of New Jersey.",
   },
   {
     id: 16,
-    title: "2020 Award of Excellence - Best Commercial Renovation $500K – $1M",
+    title: "2020 Award of Excellence",
+    subtitle: "Best Commercial Renovation $500K – $1M",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/unnamed-2-797x1024.jpg",
     organization: "Metropolitan Builders and Contractors Association of New Jersey",
     description: "Award of Excellence for Best Commercial Renovation $500K – $1M from the Metropolitan Builders and Contractors Association of New Jersey.",
   },
   {
     id: 17,
-    title: "2019 Awards of Excellence - Best Remodeled Kitchen Over $150K",
+    title: "2019 Awards of Excellence",
+    subtitle: "Best Remodeled Kitchen Over $150K",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/AOE_2019_Year_Winner_Color.jpg",
     organization: "Metropolitan Builders & Contractors Association of New Jersey",
     description: "Award of Excellence for Best Remodeled Kitchen Over $150K from the Metropolitan Builders & Contractors Association of New Jersey.",
@@ -249,28 +261,32 @@ const awards: Award[] = [
   },
   {
     id: 19,
-    title: "2018 Awards of Excellence - Best Design & Function of Specialty Room",
+    title: "2018 Awards of Excellence",
+    subtitle: "Best Design & Function of Specialty Room",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/2017-award.jpg",
     organization: "Metropolitan Builders & Contractors Association of New Jersey",
     description: "Award of Excellence for Best Design & Function of Specialty Room from the Metropolitan Builders & Contractors Association of New Jersey.",
   },
   {
     id: 20,
-    title: "2017 Awards of Excellence - Best Residential Addition/Alteration $150K – $250K",
+    title: "2017 Awards of Excellence",
+    subtitle: "Best Residential Addition/Alteration $150K – $250K",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/2017-award.jpg",
     organization: "Metropolitan Builders & Contractors Association of New Jersey",
     description: "Award of Excellence for Best Residential Addition/Alteration $150K – $250K from the Metropolitan Builders & Contractors Association of New Jersey.",
   },
   {
     id: 21,
-    title: "2017 Awards of Excellence - Best Residential Addition or Renovation $500K – $750K",
+    title: "2017 Awards of Excellence",
+    subtitle: "Best Residential Addition or Renovation $500K – $750K",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/2017-award.jpg",
     organization: "Metropolitan Builders & Contractors Association of New Jersey",
     description: "Award of Excellence for Best Residential Addition or Renovation $500K – $750K from the Metropolitan Builders & Contractors Association of New Jersey.",
   },
   {
     id: 22,
-    title: "2016 Awards of Excellence - Best Historic Residential Renovation",
+    title: "2016 Awards of Excellence",
+    subtitle: "Best Historic Residential Renovation",
     image: "https://coppolabrothersllc.com/wp-content/uploads/2024/08/2016-Award.jpg",
     organization: "Metropolitan Builders & Contractors Association of New Jersey",
     description: "Award of Excellence for Best Historic Residential Renovation from the Metropolitan Builders & Contractors Association of New Jersey.",
@@ -362,7 +378,7 @@ export default function OurReputationContent() {
       <div className="max-w-6xl mx-auto px-6 pt-16 pb-8">
         <div className="text-center mb-12">
           <div className="uppercase tracking-[4px] text-xs text-[var(--cb-gold)] mb-3">A RECORD OF EXCELLENCE</div>
-          <h1 className="font-serif text-6xl tracking-[-2.5px]">Our Reputation is the standard</h1>
+          <h1 className="text-6xl tracking-[-2.5px]">Our Reputation is the standard</h1>
         </div>
       </div>
 
@@ -370,12 +386,12 @@ export default function OurReputationContent() {
       <div className="border-t border-[#EDE8E0] py-16">
         <div className="max-w-6xl mx-auto px-6">
           <div className="uppercase tracking-[3px] text-xs text-[var(--cb-gold)] mb-3 text-center">OUR AWARDS</div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+          <div className="flex flex-wrap justify-center gap-6 mt-12">
             {awards.map((award) => (
               <div
                 key={award.id}
                 onClick={() => openModal(award, "award")}
-                className="group cursor-pointer overflow-hidden rounded-2xl border border-[#EDE8E0] bg-white transition-all hover:border-[var(--cb-gold)] hover:shadow-lg"
+                className="group cursor-pointer overflow-hidden rounded-2xl border border-[#EDE8E0] bg-white transition-all hover:border-[var(--cb-gold)] hover:shadow-lg w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(25%-1.125rem)]"
               >
                 <div className="aspect-[4/3] overflow-hidden bg-[#F5F2ED]">
                   <img
@@ -384,8 +400,11 @@ export default function OurReputationContent() {
                     className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>
-                <div className="p-5">
+                <div className="p-5 text-center">
                   <div className="font-serif text-xl tracking-tight text-balance mb-1">{award.title}</div>
+                  {award.subtitle && (
+                    <div className="text-sm tracking-tight text-balance mb-1">{award.subtitle}</div>
+                  )}
                   <div className="text-sm text-[var(--cb-gold)] tracking-[1px]">{award.organization}</div>
                 </div>
               </div>
@@ -398,12 +417,12 @@ export default function OurReputationContent() {
       <div className="border-t border-[#EDE8E0] py-16">
         <div className="max-w-6xl mx-auto px-6">
           <div className="uppercase tracking-[3px] text-xs text-[var(--cb-gold)] mb-3 text-center">Our Certifications</div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
             {certifications.map((cert, index) => (
               <div
                 key={cert.id}
                 onClick={() => openModal(cert, "cert")}
-                className={`group cursor-pointer overflow-hidden rounded-2xl border border-[#EDE8E0] bg-white transition-all hover:border-[var(--cb-gold)] hover:shadow-lg ${index === certifications.length - 1 ? 'lg:col-start-2' : ''}`}
+                className="group cursor-pointer overflow-hidden rounded-2xl border border-[#EDE8E0] bg-white transition-all hover:border-[var(--cb-gold)] hover:shadow-lg"
               >
                 <div className="aspect-[4/3] overflow-hidden bg-[#F5F2ED]">
                   {cert.image ? (
@@ -416,7 +435,7 @@ export default function OurReputationContent() {
                     <div className="flex h-full items-center justify-center text-[var(--cb-text-muted)]">Certification</div>
                   )}
                 </div>
-                <div className="p-5">
+                <div className="p-5 text-center">
                   <div className="font-serif text-xl tracking-tight text-balance">{cert.title}</div>
                 </div>
               </div>
@@ -447,7 +466,7 @@ export default function OurReputationContent() {
                     <div className="flex h-full items-center justify-center text-[var(--cb-text-muted)]">Partnership</div>
                   )}
                 </div>
-                <div className="p-5">
+                <div className="p-5 text-center">
                   <div className="font-serif text-xl tracking-tight text-balance">{partner.title}</div>
                 </div>
               </div>

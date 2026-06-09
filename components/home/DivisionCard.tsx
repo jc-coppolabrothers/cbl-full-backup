@@ -49,7 +49,7 @@ export function DivisionCard({ division, className, featured = false }: Division
 
       <div className="p-7 flex flex-col flex-1">
         <div>
-          <div className="font-serif text-2xl tracking-[-0.4px] text-[var(--cb-navy)]">
+          <div className="cinzel-heading text-2xl tracking-[-0.4px] text-[var(--cb-navy)]">
             {division.title}
           </div>
           <div className="mt-1 text-[var(--cb-gold)] text-sm tracking-wide">

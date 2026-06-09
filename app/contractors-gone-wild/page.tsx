@@ -30,7 +30,7 @@ export default function ContractorsGoneWildPage() {
       <div className="relative bg-[var(--cb-navy)] text-white pt-20 pb-16">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <div className="text-[var(--cb-red)] text-xs tracking-[4px] mb-4">A SPECIALIZED DIVISION OF COPPOLA BROTHERS</div>
-          <h1 className="font-serif text-6xl md:text-7xl tracking-[-2.5px] mb-5">Contractors Gone Wild</h1>
+          <h1 className="text-6xl md:text-7xl tracking-[-2.5px] mb-5">Contractors Gone Wild</h1>
           <p className="text-2xl text-white/90 max-w-lg mx-auto">We fix what others break.</p>
         </div>
       </div>
@@ -50,7 +50,7 @@ export default function ContractorsGoneWildPage() {
         {/* The Promise */}
         <div className="my-16 p-10 border border-[#EDE8E0] bg-white rounded-2xl">
           <div className="uppercase text-xs tracking-[3px] text-[var(--cb-red)] mb-2">THE CGW PROMISE</div>
-          <div className="font-serif text-4xl tracking-tight text-balance">We do not walk away until the result is extraordinary.</div>
+          <div className="cinzel-heading text-4xl tracking-tight text-balance">We do not walk away until the result is extraordinary.</div>
         </div>
 
         {/* Before / After */}
@@ -87,7 +87,7 @@ export default function ContractorsGoneWildPage() {
       <div className="bg-[var(--cb-red)] py-12 text-white">
         <div className="max-w-3xl mx-auto px-6 text-center">
           <div className="uppercase tracking-[3px] text-sm text-white/70 mb-3">DEDICATED PLATFORM</div>
-          <h3 className="font-serif text-4xl tracking-[-0.5px] mb-4">Visit ContractorsGoneWild.com</h3>
+          <h3 className="text-4xl tracking-[-0.5px] mb-4">Visit ContractorsGoneWild.com</h3>
           <p className="text-white/90 mb-7 max-w-md mx-auto">
             For a dedicated experience focused exclusively on contractor disaster recovery, 
             visit our specialized platform.
@@ -107,7 +107,7 @@ export default function ContractorsGoneWildPage() {
       {/* Final CTA */}
       <div className="max-w-xl mx-auto px-6 py-20 text-center">
         <p className="text-sm tracking-[2px] text-[var(--cb-text-muted)] mb-3">YOUR SITUATION IS NOT HOPELESS</p>
-        <h2 className="font-serif text-5xl tracking-[-1px] mb-6">Tell us what happened.</h2>
+        <h2 className="text-5xl tracking-[-1px] mb-6">Tell us what happened.</h2>
         <ElegantButton href="/contact" variant="cgw" className="mx-auto">Begin the Conversation</ElegantButton>
       </div>
     </div>

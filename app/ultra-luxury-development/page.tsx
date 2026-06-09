@@ -30,7 +30,7 @@ export default function UltraLuxuryDevelopmentPage() {
         />
         <div className="absolute inset-0 bg-black/20" />
         <div className="relative z-10 text-center max-w-3xl px-6">
-          <div className="uppercase tracking-[4px] text-xs text-[var(--cb-gold)] mb-4">ULTRA-LUXURY DEVELOPMENT</div>
+          <div className="uppercase tracking-[4px] text-xs opacity-90 mb-4">ULTRA-LUXURY DEVELOPMENT</div>
           <p className="text-3xl md:text-4xl tracking-[-0.5px] text-white/95 text-balance">
             We assemble exceptional teams and capital to deliver world-class ultra-luxury destinations.
           </p>
@@ -130,7 +130,7 @@ export default function UltraLuxuryDevelopmentPage() {
         <div className="max-w-4xl mx-auto px-6">
           <div className="border border-[#EDE8E0] rounded-3xl p-12 text-center bg-white">
             <div className="text-[var(--cb-gold)] tracking-[2.5px] text-sm mb-3">FOR QUALIFIED PARTNERS</div>
-            <h2 className="font-serif text-3xl tracking-tight mb-4">Let's create something of lasting significance together.</h2>
+            <h2 className="text-3xl tracking-tight mb-4">Let's create something of lasting significance together.</h2>
             <p className="text-[var(--cb-text-muted)] mb-8 max-w-md mx-auto">We selectively pursue a small number of extraordinary projects with partners who share our vision.</p>
             <ElegantButton href="/contact" variant="gold">Inquire About Partnerships</ElegantButton>
           </div>

@@ -18,7 +18,7 @@ export default function AboutPage() {
         <div className="max-w-5xl mx-auto px-6">
           <div className="text-center mb-12">
             <div className="uppercase tracking-[3.5px] text-xs text-[var(--cb-gold)] mb-3">OUR CIRCLE OF LEADERSHIP</div>
-            <h2 className="font-serif text-5xl tracking-[-1.8px]">Experience that earns its place.</h2>
+            <h2 className="text-5xl tracking-[-1.8px]">Experience that earns its place.</h2>
             <p className="text-[var(--cb-text-muted)] mt-4 max-w-md mx-auto">Our leadership team brings together deep experience in construction, development, capital markets and operations. We apply decades of discipline and discretion to every engagement, maintaining a consistent standard of excellence across all areas of our work.</p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">

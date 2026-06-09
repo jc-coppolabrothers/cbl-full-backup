@@ -152,7 +152,6 @@ export function HeroVideoMontage() {
           CINEMATIC OVERLAYS — Deep, quiet, seductive
           ===================================================== */}
       <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/35 to-black/55" />
-      <div className="absolute inset-0 bg-[radial-gradient(rgba(255,255,255,0.06)_0.8px,transparent_1.5px)] bg-[length:4px_4px]" />
 
       {/* =====================================================
           TEXT CHOREOGRAPHY — Pure white, perfectly centered
@@ -162,7 +161,7 @@ export function HeroVideoMontage() {
           {/* Primary Tagline — fades out on scroll */}
           <motion.div
             style={{ opacity: taglineOpacity }}
-            className="font-serif text-[42px] leading-[0.96] tracking-[-2.2px] md:text-[58px] md:tracking-[-3.2px] lg:text-[68px]"
+            className="cinzel-heading text-[42px] leading-[0.96] tracking-[-2.2px] md:text-[58px] md:tracking-[-3.2px] lg:text-[68px]"
           >
             Understated.<br />
             Exceptional.<br />

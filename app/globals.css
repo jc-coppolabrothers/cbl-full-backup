@@ -61,11 +61,17 @@
 /* ------------------------------------------------------------
    TYPOGRAPHY — Ultra Luxury
    ------------------------------------------------------------ */
+
+/* Satoshi @font-face is provided by next/font/local (see app/layout.tsx).
+   This is the clean, optimized approach (self-hosted, preloaded, no external requests).
+*/
 @theme inline {
-  --font-sans: var(--font-body);
+  --font-sans: var(--font-satoshi);
   --font-serif: var(--font-serif);
   --font-mono: var(--font-geist-mono);
-  --font-heading: var(--font-serif);
+  --font-cinzel: var(--font-cinzel);
+  --font-heading: var(--font-cinzel); /* h1-h3 */
+  --font-subheading: var(--font-serif); /* h4-h5 */
 }
 
 /* ------------------------------------------------------------
@@ -83,18 +89,43 @@
     background-color: var(--cb-rich-cream);
     color: var(--cb-text-primary);
     line-height: 1.7;
+    /* Refined readability for understated luxury (Satoshi): subtle OpenType features for elegance + crispness */
+    font-feature-settings: "kern" "tnum" "cv11";
   }
 
-  h1, h2, h3, h4, .serif-heading {
+  h1, h2, h3 {
+    font-family: var(--font-cinzel);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  h4, h5, .serif-heading, .playfair-heading {
     font-family: var(--font-serif);
     font-weight: 500;
     letter-spacing: -0.02em;
     line-height: 1.1;
   }
 
+  /* Explicit utility for major display headings (used on non-semantic elements or to guarantee Cinzel) */
+  .cinzel-heading {
+    font-family: var(--font-cinzel);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  /* Dedicated bold face for navbar and hamburger menu (per request) */
+  .satoshi-bold {
+    font-family: var(--font-satoshi-bold);
+    font-weight: 700;
+  }
+
   h1 { font-size: clamp(2.75rem, 6vw, 5rem); }
   h2 { font-size: clamp(2.25rem, 4.5vw, 3.5rem); }
   h3 { font-size: clamp(1.5rem, 3vw, 2.25rem); }
+  h4 { font-size: clamp(1.25rem, 2.5vw, 1.75rem); }
+  h5 { font-size: clamp(1.125rem, 2vw, 1.5rem); }
 
   .heading-strong {
     font-family: var(--font-body);

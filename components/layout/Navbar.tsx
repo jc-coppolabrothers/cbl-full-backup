@@ -112,7 +112,7 @@ export function Navbar() {
                       render={
                         <Link
                           href={link.href}
-                          className="block w-full text-left hover:text-[var(--cb-gold)] font-bold font-sans"
+                          className="block w-full text-left hover:text-[var(--cb-gold)] satoshi-bold"
                         >
                           {link.label}
                         </Link>
@@ -127,7 +127,7 @@ export function Navbar() {
                       render={
                         <Link
                           href={link.href}
-                          className="block w-full text-left hover:text-[var(--cb-gold)] font-bold font-sans"
+                          className="block w-full text-left hover:text-[var(--cb-gold)] satoshi-bold"
                         >
                           {link.label}
                         </Link>
@@ -141,19 +141,22 @@ export function Navbar() {
           </div>
 
         {/* Center: Division links.
-            On full screen / wide viewports the links are spread further apart (via wide max-w + justify-between).
-            As the window shrinks, the effective separation between them naturally reduces.
-            Hidden below md (mobile uses the sheet menu). The flex-1 spacers on sides keep
-            the group centered and prevent the link text from passing under the hamburger or button. */}
+            The three links are kept as a content-sized group (no w-full or justify-between on the links container)
+            so the middle link (Ultra-Luxury Development) stays perfectly centered on screen.
+            The left and right flex-1 spacers balance the layout.
+            As the window shrinks the gaps between the three links decrease (sides move inward toward center)
+            while the group as a whole remains centered.
+            Current large-screen base gap/spacing preserved at the widest breakpoint.
+            Hidden below md (uses hamburger menu). */}
         <div className="hidden md:flex justify-center">
-          <div className="flex items-center justify-between w-full max-w-[1350px] lg:max-w-[1800px] xl:max-w-[2250px] 2xl:max-w-[2700px] gap-[15.75rem]">
+          <div className="flex items-center gap-8 md:gap-12 lg:gap-20 xl:gap-28 2xl:gap-[15.75rem]">
             {DIVISION_LINKS.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 className={cn(
-                  "text-base tracking-[0.33px] transition-colors hover:text-[var(--cb-gold)] text-[var(--cb-navy)] font-bold font-sans",
-                  pathname === link.href && "text-[var(--cb-navy)] font-bold"
+                  "text-base tracking-[0.33px] transition-colors hover:text-[var(--cb-gold)] text-[var(--cb-navy)] satoshi-bold",
+                  pathname === link.href && "text-[var(--cb-navy)]"
                 )}
               >
                 {link.label}
@@ -166,7 +169,7 @@ export function Navbar() {
         <div className="flex-1 flex items-center justify-end">
           <Link
             href="/contact"
-            className="inline-flex items-center justify-center rounded-full bg-[var(--cb-navy)] text-white text-base tracking-[2px] px-6 py-2.5 hover:bg-[var(--cb-gold)] hover:text-[var(--cb-navy)] transition-colors font-bold font-sans"
+            className="inline-flex items-center justify-center rounded-full bg-[var(--cb-navy)] text-white text-sm lg:text-base tracking-[2px] px-4 lg:px-6 py-1.5 lg:py-2.5 hover:bg-[var(--cb-gold)] hover:text-[var(--cb-navy)] transition-colors satoshi-bold whitespace-nowrap"
           >
             Begin the Conversation
           </Link>

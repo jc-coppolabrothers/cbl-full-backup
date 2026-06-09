@@ -67,7 +67,7 @@ export function BeforeAfterGallery() {
         <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 via-black/80 to-transparent p-8 md:p-10 text-white">
           <div className="max-w-3xl">
             <div className="uppercase text-xs tracking-[2.5px] text-[var(--cb-gold)] mb-2">TRANSFORMATION</div>
-            <div className="font-serif text-3xl tracking-tight mb-3">{comparisons[active].title}</div>
+            <div className="cinzel-heading text-3xl tracking-tight mb-3">{comparisons[active].title}</div>
             <p className="text-white/90 max-w-2xl text-[15px] leading-relaxed">{comparisons[active].story}</p>
           </div>
         </div>
