@@ -30,7 +30,7 @@ export function SectionHeading({
       )}
       <h2 className="cinzel-heading text-balance">{title}</h2>
       {description && (
-        <p className="mt-4 text-[var(--cb-text-muted)] max-w-2xl text-[15px] leading-relaxed tracking-[-0.1px] mx-auto">
+        <p className="mt-4 text-[var(--cb-text-muted)] max-w-2xl text-lg leading-relaxed tracking-[-0.1px] mx-auto">
           {description}
         </p>
       )}

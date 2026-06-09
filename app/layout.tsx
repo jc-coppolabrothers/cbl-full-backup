@@ -11,12 +11,13 @@ import { SEO } from "@/lib/constants";
  * Premium typography stack for Coppola Brothers LLC (understated luxury / quiet luxury)
  * - Cinzel (serif): h1, h2, h3 — stylish, significant, elegant.
  * - Playfair Display (serif): h4, h5, subheadings, logo lockups.
- * - Satoshi (sans): body text, paragraphs, navigation, buttons, and all UI elements — clean, modern, premium.
+ * - Neue-Haas-Grotesk (sans): body text, paragraphs, buttons, and all UI elements — clean, modern, premium.
+ * - Crimson Text (serif): available for other uses (no longer primary for navigation).
  * - Inter (sans): secondary fallback.
  * - Geist Mono: monospace for code/labels.
  *
- * Satoshi is now fully activated via next/font/local using the file at app/fonts/Satoshi-Variable.otf
- * (sourced from public/fonts/Satoshi-Variable.otf provided by user).
+ * Neue-Haas-Grotesk loaded for body/UI from app/fonts/ (sourced from public/fonts/).
+ * Crimson Text loaded for navigation from app/fonts/ (sourced from public/fonts/).
  */
 const cinzel = Cinzel({
   variable: "--font-cinzel",
@@ -48,23 +49,46 @@ const geistMono = Geist_Mono({
 });
 
 /**
- * Satoshi (body / UI / navigation font)
- * Loaded via next/font/local from the self-hosted file the user provided.
- * File: app/fonts/Satoshi-Variable.otf (copied from public/fonts/)
- * This gives full Next.js optimization: self-hosting, preloading, no external requests.
+ * Neue-Haas-Grotesk (body / UI font)
+ * Loaded via next/font/local from the self-hosted file in public/fonts (copied to app/fonts/).
+ * This replaces Satoshi-Variable as the main body sans-serif font.
+ * Gives full Next.js optimization: self-hosting, preloading, no external requests.
  */
-const satoshi = localFont({
-  src: "./fonts/Satoshi-Variable.otf",
-  variable: "--font-satoshi",
-  weight: "300 900",
+const neueHaas = localFont({
+  src: "./fonts/Neue-Haas-Grotesk.ttf",
+  variable: "--font-neue-haas",
+  // Assuming the provided file supports a range of weights; adjust if it's a specific weight file.
+  weight: "400 700",
   style: "normal",
   display: "swap",
 });
 
-const satoshiBold = localFont({
-  src: "./fonts/Satoshi-Bold.otf",
-  variable: "--font-satoshi-bold",
+const neueHaasBold = localFont({
+  src: "./fonts/Neue-Haas-Grotesk-Bold.ttf",
+  variable: "--font-neue-haas-bold",
   weight: "700",
+  style: "normal",
+  display: "swap",
+});
+
+/**
+ * Crimson Text (navigation font)
+ * Regular navigation text: CrimsonText-Regular
+ * Active/bold navigation items: CrimsonText-SemiBold
+ * Loaded from app/fonts/ (copied from public/fonts/).
+ */
+const crimsonRegular = localFont({
+  src: "./fonts/CrimsonText-Regular.ttf",
+  variable: "--font-crimson-regular",
+  weight: "400",
+  style: "normal",
+  display: "swap",
+});
+
+const crimsonSemiBold = localFont({
+  src: "./fonts/CrimsonText-SemiBold.ttf",
+  variable: "--font-crimson-semibold",
+  weight: "600",
   style: "normal",
   display: "swap",
 });
@@ -96,11 +120,13 @@ export default function RootLayout({
     <html
       lang="en"
       data-scroll-behavior="smooth"
-      className={`${cinzel.variable} ${playfair.variable} ${satoshi.variable} ${satoshiBold.variable} ${inter.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${cinzel.variable} ${playfair.variable} ${neueHaas.variable} ${neueHaasBold.variable} ${crimsonRegular.variable} ${crimsonSemiBold.variable} ${inter.variable} ${geistMono.variable} h-full antialiased`}
       style={{
-        // Body / UI / navigation font: Satoshi (primary) via next/font/local.
+        // Body / UI font: Neue-Haas-Grotesk (primary) via next/font/local.
+        // Navigation elements (footer explore, navbar divisions/button/hamburger) use Neue-Haas-Grotesk (regular + bold variant).
+        // (Crimson Text remains available but is no longer used for main nav.)
         // Headings: Cinzel (h1-h3) and Playfair Display (h4-h5).
-        '--font-body': 'var(--font-satoshi)',
+        '--font-body': 'var(--font-neue-haas)',
       } as React.CSSProperties}
     >
       <body className="min-h-full flex flex-col bg-[var(--cb-rich-cream)]">

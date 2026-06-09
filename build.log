@@ -1,0 +1,46 @@
+
+> cbllc-website-build@0.1.0 build
+> next build
+
+▲ Next.js 16.2.6 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 7.1s
+  Running TypeScript ...
+  Finished TypeScript in 7.3s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/23) ...
+  Generating static pages using 7 workers (5/23) 
+  Generating static pages using 7 workers (11/23) 
+  Generating static pages using 7 workers (17/23) 
+✓ Generating static pages using 7 workers (23/23) in 1055ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ƒ /api/contact
+├ ○ /construction-management
+├ ○ /contact
+├ ○ /contractors-gone-wild
+├ ○ /gallery
+├ ○ /landing-review
+├ ○ /legacy-resolution
+├ ○ /our-reputation
+├ ○ /owners-representation
+├ ○ /preview-1
+├ ○ /preview-2
+├ ○ /preview-3
+├ ○ /preview-4
+├ ○ /preview-5
+├ ○ /preview-6
+├ ○ /preview-kerzner-1
+├ ○ /preview-kerzner-2
+├ ○ /preview-kerzner-3
+└ ○ /ultra-luxury-development
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

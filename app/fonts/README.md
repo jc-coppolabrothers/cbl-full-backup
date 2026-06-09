@@ -1,51 +1,53 @@
-# Satoshi Font Files (for body, navigation, UI)
+# Font Files (body: Neue-Haas-Grotesk, navigation: Crimson Text, etc.)
 
-**Status: Successfully detected and activated.**
+**Current body font: Neue-Haas-Grotesk (replaced Satoshi-Variable)**
 
-The user placed `Satoshi-Variable.otf` in `public/fonts/`. A copy has been made at `app/fonts/Satoshi-Variable.otf` for `next/font/local`.
+The user placed `Neue-Haas-Grotesk.ttf` in `public/fonts/`. A copy has been made at `app/fonts/Neue-Haas-Grotesk.ttf` for `next/font/local`.
 
-Satoshi is now the active font for **all body text, paragraphs, navigation links, buttons, form controls, and UI elements** across the entire site.
+Neue-Haas-Grotesk is now the active font for **all body text, paragraphs, buttons, forms, and other UI elements** across the entire site (via --font-body and --font-sans).
+
+Navigation uses Crimson Text (CrimsonText-Regular for regular nav text; CrimsonText-SemiBold for active/bold nav items) via dedicated classes (.crimson-regular / .crimson-semibold).
 
 It pairs with Cinzel (major headings h1-h3 + .cinzel-heading) and Playfair Display (subheadings h4/h5 + accents/logo) for the understated luxury / quiet luxury aesthetic.
 
-## Current implementation (fully activated)
+## Current implementation (body font)
 
 In `app/layout.tsx`:
 
 ```ts
 import localFont from "next/font/local";
 
-const satoshi = localFont({
-  src: "./fonts/Satoshi-Variable.otf",
-  variable: "--font-satoshi",
-  weight: "300 900",
+const neueHaas = localFont({
+  src: "./fonts/Neue-Haas-Grotesk.ttf",
+  variable: "--font-neue-haas",
+  weight: "400 700",
   style: "normal",
   display: "swap",
 });
 ```
 
 - The variable is included in `<html className>`
-- `--font-body` is set to `var(--font-satoshi)`
+- `--font-body` is set to `var(--font-neue-haas)`
 - Tailwind theme `--font-sans` points to it (via globals.css)
 
-File in use: `app/fonts/Satoshi-Variable.otf` (sourced from the `public/fonts/Satoshi-Variable.otf` you provided, ~49.5 KB).
+File in use: `app/fonts/Neue-Haas-Grotesk.ttf` (sourced from `public/fonts/Neue-Haas-Grotesk.ttf`).
 
-## Updating the font file
+## Navigation fonts (separate)
 
-- To switch to a better WOFF2 version (recommended for production):
-  1. Download the Variable WOFF2 from https://www.fontshare.com/fonts/satoshi
-  2. Replace the `.otf` with `Satoshi-Variable.woff2` in both `public/fonts/` and `app/fonts/`
-  3. Change the `src` line in the localFont definition to `"./fonts/Satoshi-Variable.woff2"`
-  4. Rebuild / restart dev server
+Crimson Text loaded similarly:
+- CrimsonText-Regular.ttf → --font-crimson-regular
+- CrimsonText-SemiBold.ttf → --font-crimson-semibold
+
+See `components/layout/Navbar.tsx` and `components/layout/Footer.tsx` for usage in nav links (regular vs. semibold for active/bold).
 
 ## Notes
 
-- OTF is supported by `next/font/local` (Next.js optimizes and serves the right formats to the browser).
-- WOFF2 is preferred for size and performance on the web.
-- The manual `@font-face` in globals.css has been removed — `next/font/local` now owns the font loading rules for optimal results.
-- Changes apply globally: landing page, Ultra Luxury Development, Owner’s Representation, Construction Management, Contact, Our Reputation, About, etc.
+- The provided .ttf is used directly (adjust weight range in localFont if this file is a specific weight only).
+- `next/font/local` owns the font loading rules for optimal results (self-hosted, preloaded).
+- Changes apply globally for body/UI: landing page, Ultra Luxury Development, Owner’s Representation, Construction Management, Contact, Our Reputation, About, etc.
+- Headings (Cinzel / Playfair) and other elements remain unchanged.
 
 After changing font files, run `npm run build` (or restart `npm run dev`) to pick up the updates.
 
 ## Fallbacks
-Inter remains available as a secondary fallback in the font stacks if needed.
+Inter remains available as a secondary fallback in the font stacks if needed. (Satoshi remnants may still exist in public/fonts/ but are no longer the primary body font.)

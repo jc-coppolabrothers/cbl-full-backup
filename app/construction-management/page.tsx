@@ -22,15 +22,15 @@ export default function ConstructionManagementPage() {
   return (
     <div className="bg-[var(--cb-rich-cream)]">
       {/* Hero / Opening Statement */}
-      <div className="relative h-[90vh] flex items-end bg-[var(--cb-navy)] text-white pb-16">
+      <div className="relative h-[90vh] flex items-center bg-[var(--cb-navy)] text-white pt-150 pb-8">
         <div 
           className="absolute inset-0 bg-cover bg-[50%_65%]" 
           style={{ backgroundImage: "url('/images/construction-management/hero/main.jpg')" }} 
         />
-        {/* Increased hero height to 90vh and adjusted bg-position to 50%_65% so more of the full vertical composition (top of house + intracoastal/water at bottom) is visible at once. Text block kept low with pb-16. */}
+        {/* Increased hero height to 90vh and adjusted bg-position to 50%_65% so more of the full vertical composition (top of house + intracoastal/water at bottom) is visible at once. Text block shifted down (pt-150) so the "CONSTRUCTION MANAGEMENT" label sits over the pool in the image. */}
         <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/20 to-black/45" />
         <div className="relative max-w-5xl mx-auto px-6 pb-6 text-center">
-          <div className="uppercase text-xs tracking-[4px] opacity-95 mb-6">CONSTRUCTION MANAGEMENT</div>
+          <div className="uppercase text-xs tracking-[4px] text-[var(--cb-gold)] mb-6">CONSTRUCTION MANAGEMENT</div>
           <p className="max-w-3xl text-2xl tracking-[-0.3px] text-white/95 text-balance">
             We serve as a trusted extension of the owner’s team, bringing the perspective of an advisor and the accountability of a contractor. Our work is reserved for clients who expect extraordinary results and understand that true quality is delivered through experience, transparency and an unwavering attention to detail.
           </p>
@@ -45,7 +45,7 @@ export default function ConstructionManagementPage() {
               eyebrow="Our Model" 
               title="Transparency as Standard" 
             />
-            <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 space-y-6 text-[17px] leading-relaxed">
+            <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 space-y-6 leading-relaxed">
               <p>
                 Our engagements are built on a cost-plus foundation with complete open-book visibility. Every cost is documented, every schedule is shared in real time and every decision is made with the owner’s long-term interests at the center.
               </p>
@@ -86,7 +86,7 @@ export default function ConstructionManagementPage() {
                 eyebrow="Our Focus" 
                 title="Luxury Residential Remodeling &amp; Complex Projects" 
               />
-              <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 space-y-6 text-[17px] leading-relaxed">
+              <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 space-y-6 leading-relaxed">
                 <p>
                   Our practice centers on luxury residential remodeling along with select complex commercial projects that demand exceptional levels of coordination and craftsmanship.
                 </p>
@@ -107,7 +107,7 @@ export default function ConstructionManagementPage() {
               eyebrow="The Foundation" 
               title="The Caliber of Our Team" 
             />
-            <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 space-y-6 text-[17px] leading-relaxed">
+            <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 space-y-6 leading-relaxed">
               <p>
                 Our reputation is built on the strength and experience of the people who lead and execute every project. With decades of high-stakes work across demanding residential and commercial environments, our team brings judgment, discipline and a deep understanding of what it takes to deliver exceptional outcomes.
               </p>
@@ -163,7 +163,7 @@ export default function ConstructionManagementPage() {
             ].map((item, index) => (
               <div key={index} className="luxury-card p-9 rounded-2xl border border-[#EDE8E0]">
                 <div className="font-serif text-2xl tracking-tight mb-5">{item.title}</div>
-                <p className="text-[var(--cb-text-muted)] leading-relaxed text-[15px]">{item.desc}</p>
+                <p className="text-[var(--cb-text-muted)] leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -186,7 +186,7 @@ export default function ConstructionManagementPage() {
         <div className="max-w-2xl mx-auto px-6 text-center">
           <div className="uppercase tracking-[3px] text-xs text-[var(--cb-gold)] mb-3">FOR PROJECTS OF CONSEQUENCE</div>
           <h2 className="text-5xl tracking-[-1.2px] mb-6 text-[var(--cb-navy)]">Let's explore what's possible when experience, discretion and ambition align.</h2>
-          <p className="max-w-md mx-auto text-[var(--cb-text-muted)] mb-10 text-lg">
+          <p className="max-w-md mx-auto text-[var(--cb-text-muted)] mb-10">
             We are selective in the work we undertake. If you are seeking a true partner who shares your commitment to quality, transparency and exceptional outcomes, we invite you to reach out.
           </p>
           <ElegantButton href="/contact" variant="gold">Begin the Conversation</ElegantButton>

@@ -87,18 +87,18 @@ export function Navbar() {
       {/* ========== BOTTOM ROW: Main Navigation Bar ========== */}
       <div
         className={cn(
-          "h-14 flex items-center transition-all duration-500 px-4",
+          "h-14 flex items-center transition-all duration-500 px-4 relative",
           isMinimal 
             ? "shadow-sm bg-[var(--cb-rich-cream)] backdrop-blur-xl border-b border-[#EDE8E0]" 
             : "bg-[var(--cb-rich-cream)] backdrop-blur-md border-b border-white/20"
         )}
       >
-        {/* Left: Hamburger (flex-1 spacer ensures centering of middle group + pushes to far left) */}
+        {/* Left: Hamburger + small buffer (flex-1 pushes the absolute center group to stay truly centered) */}
         <div className="flex-1 flex items-center">
           <Sheet>
             <SheetTrigger
               aria-label="Open menu"
-              className="p-2 text-[var(--cb-navy)] hover:text-[var(--cb-gold)] transition-colors"
+              className="p-2 mr-1 text-[var(--cb-navy)] hover:text-[var(--cb-gold)] transition-colors"
             >
               <Menu size={22} strokeWidth={1.75} />
             </SheetTrigger>
@@ -112,7 +112,7 @@ export function Navbar() {
                       render={
                         <Link
                           href={link.href}
-                          className="block w-full text-left hover:text-[var(--cb-gold)] satoshi-bold"
+                          className="block w-full text-left hover:text-[var(--cb-gold)] neue-haas-bold"
                         >
                           {link.label}
                         </Link>
@@ -127,7 +127,7 @@ export function Navbar() {
                       render={
                         <Link
                           href={link.href}
-                          className="block w-full text-left hover:text-[var(--cb-gold)] satoshi-bold"
+                          className="block w-full text-left hover:text-[var(--cb-gold)] neue-haas-bold"
                         >
                           {link.label}
                         </Link>
@@ -136,26 +136,22 @@ export function Navbar() {
                   ))}
                 </div>
               </div>
-              </SheetContent>
-            </Sheet>
-          </div>
+            </SheetContent>
+          </Sheet>
+        </div>
 
-        {/* Center: Division links.
-            The three links are kept as a content-sized group (no w-full or justify-between on the links container)
-            so the middle link (Ultra-Luxury Development) stays perfectly centered on screen.
-            The left and right flex-1 spacers balance the layout.
-            As the window shrinks the gaps between the three links decrease (sides move inward toward center)
-            while the group as a whole remains centered.
-            Current large-screen base gap/spacing preserved at the widest breakpoint.
+        {/* Center: Division links — absolutely centered so Ultra-Luxury Development stays perfectly centered at all times.
+            Responsive gaps let the two outer divisions get closer as the window shrinks.
+            The flex-1 left/right spacers create the side buffers.
             Hidden below md (uses hamburger menu). */}
-        <div className="hidden md:flex justify-center">
-          <div className="flex items-center gap-8 md:gap-12 lg:gap-20 xl:gap-28 2xl:gap-[15.75rem]">
+        <div className="hidden md:flex absolute left-1/2 -translate-x-1/2">
+          <div className="flex items-center gap-8 md:gap-12 lg:gap-20 xl:gap-28 2xl:gap-[15.75rem] mr-2">
             {DIVISION_LINKS.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 className={cn(
-                  "text-base tracking-[0.33px] transition-colors hover:text-[var(--cb-gold)] text-[var(--cb-navy)] satoshi-bold",
+                  "text-base tracking-[0.33px] transition-colors hover:text-[var(--cb-gold)] text-[var(--cb-navy)] neue-haas-bold",
                   pathname === link.href && "text-[var(--cb-navy)]"
                 )}
               >
@@ -165,11 +161,11 @@ export function Navbar() {
           </div>
         </div>
 
-        {/* Right: "Begin the Conversation" button (flex-1 spacer + justify-end pushes to far right) */}
+        {/* Right: "Begin the Conversation" button (flex-1 + justify-end + ml-2 buffer immediately left of the button) */}
         <div className="flex-1 flex items-center justify-end">
           <Link
             href="/contact"
-            className="inline-flex items-center justify-center rounded-full bg-[var(--cb-navy)] text-white text-sm lg:text-base tracking-[2px] px-4 lg:px-6 py-1.5 lg:py-2.5 hover:bg-[var(--cb-gold)] hover:text-[var(--cb-navy)] transition-colors satoshi-bold whitespace-nowrap"
+            className="inline-flex items-center justify-center rounded-full bg-[var(--cb-navy)] text-white text-sm lg:text-base tracking-[2px] px-4 lg:px-6 py-1.5 lg:py-2.5 hover:bg-[var(--cb-gold)] hover:text-[var(--cb-navy)] transition-colors neue-haas-bold whitespace-nowrap ml-2"
           >
             Begin the Conversation
           </Link>

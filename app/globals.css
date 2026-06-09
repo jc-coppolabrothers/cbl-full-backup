@@ -62,11 +62,11 @@
    TYPOGRAPHY — Ultra Luxury
    ------------------------------------------------------------ */
 
-/* Satoshi @font-face is provided by next/font/local (see app/layout.tsx).
+/* Neue-Haas-Grotesk (body/UI) and Crimson Text (navigation only) fonts provided by next/font/local (see app/layout.tsx).
    This is the clean, optimized approach (self-hosted, preloaded, no external requests).
 */
 @theme inline {
-  --font-sans: var(--font-satoshi);
+  --font-sans: var(--font-neue-haas);
   --font-serif: var(--font-serif);
   --font-mono: var(--font-geist-mono);
   --font-cinzel: var(--font-cinzel);
@@ -86,11 +86,17 @@
 
   body {
     font-family: var(--font-body);
+    font-size: 18px;
     background-color: var(--cb-rich-cream);
     color: var(--cb-text-primary);
     line-height: 1.7;
-    /* Refined readability for understated luxury (Satoshi): subtle OpenType features for elegance + crispness */
+    /* Refined readability for understated luxury (Neue-Haas-Grotesk): subtle OpenType features for elegance + crispness */
     font-feature-settings: "kern" "tnum" "cv11";
+  }
+
+  p,
+  .prose p {
+    font-size: 18px;
   }
 
   h1, h2, h3 {
@@ -115,10 +121,24 @@
     line-height: 1.1;
   }
 
-  /* Dedicated bold face for navbar and hamburger menu (per request) */
-  .satoshi-bold {
-    font-family: var(--font-satoshi-bold);
+  /* Neue-Haas-Grotesk for navigation (regular + bold) */
+  .neue-haas {
+    font-family: var(--font-neue-haas);
+  }
+
+  .neue-haas-bold {
+    font-family: var(--font-neue-haas-bold);
     font-weight: 700;
+  }
+
+  /* Crimson Text (available but no longer used for main navigation) */
+  .crimson-regular {
+    font-family: var(--font-crimson-regular);
+  }
+
+  .crimson-semibold {
+    font-family: var(--font-crimson-semibold);
+    font-weight: 600;
   }
 
   h1 { font-size: clamp(2.75rem, 6vw, 5rem); }

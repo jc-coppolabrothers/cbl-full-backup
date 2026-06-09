@@ -46,17 +46,17 @@ export function Footer() {
             <div className="uppercase tracking-[2px] text-xs mb-4 text-white/50">Explore</div>
             <ul className="space-y-2.5 text-[15px] mb-8">
               <li>
-                <Link href="/our-reputation" className="hover:text-[var(--cb-gold)] transition-colors">
+                <Link href="/our-reputation" className="hover:text-[var(--cb-gold)] transition-colors neue-haas">
                   Our Reputation
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="hover:text-[var(--cb-gold)] transition-colors">
+                <Link href="/about" className="hover:text-[var(--cb-gold)] transition-colors neue-haas">
                   Meet the Team
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="hover:text-[var(--cb-gold)] transition-colors">
+                <Link href="/contact" className="hover:text-[var(--cb-gold)] transition-colors neue-haas">
                   Begin the Conversation
                 </Link>
               </li>

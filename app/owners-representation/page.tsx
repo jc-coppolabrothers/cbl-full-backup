@@ -27,14 +27,13 @@ export default function OwnersRepresentationPage() {
   return (
     <div className="bg-[#F8F6F1]">
       {/* Hero Section */}
-      <div className="relative h-[70vh] flex items-center justify-center overflow-hidden">
+      <div className="relative h-[70vh] flex items-center justify-center overflow-hidden pt-40">
         <div 
           className="absolute inset-0 bg-cover bg-center" 
           style={{ backgroundImage: "url('/images/owners-representation/hero/hero.jpg')" }} 
         />
-        <div className="absolute inset-0 bg-black/20" />
         <div className="relative z-10 text-center max-w-3xl px-6">
-          <div className="uppercase tracking-[4px] text-xs text-white/90 mb-4">OWNER'S REPRESENTATION</div>
+          <div className="uppercase tracking-[4px] text-xs text-[var(--cb-gold)] mb-4">OWNER'S REPRESENTATION</div>
           <p className="text-3xl md:text-4xl tracking-[-0.5px] text-white/95 text-balance">
             Resolving projects losing direction.
           </p>
@@ -48,7 +47,7 @@ export default function OwnersRepresentationPage() {
             eyebrow="Impact Projects" 
             title="Subject Matter Authority" 
           />
-          <div className="prose prose-lg max-w-3xl mx-auto mt-6 text-[var(--cb-text-muted)] text-[17px] leading-relaxed">
+          <div className="prose prose-lg max-w-3xl mx-auto mt-6 text-[var(--cb-text-muted)] leading-relaxed">
             <p>We are the subject matter authority in resolving complex construction challenges. We've built our reputation by stepping into complex challenges and delivering leadership, clarity and results. Problems that requires high agency, deep expertise and trusted judgement is where we excel.</p>
           </div>
         </div>
@@ -72,7 +71,7 @@ export default function OwnersRepresentationPage() {
                 eyebrow="What We Do" 
                 title="Single Point of Contact" 
               />
-              <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 text-[17px] leading-relaxed">
+              <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 leading-relaxed">
                 <p>We act as a single point of contact for owners, ensuring their vision is realized. Whether a project has gone off course we bring high-agency problem-solving to complex situations. We represent the owner’s interests clearly and effectively, whether the owner is a board of directors, a high-net-worth individual, or a corporate team.</p>
               </div>
             </div>
@@ -91,12 +90,12 @@ export default function OwnersRepresentationPage() {
           <div className="bg-white p-10 rounded-2xl border border-[#EDE8E0]">
             <div className="uppercase tracking-[3px] text-xs text-[var(--cb-gold)] mb-3">REACTIVE RESOLUTION</div>
             <h3 className="text-3xl tracking-tight mb-4">Resolving Projects Gone Off Track</h3>
-            <p className="text-[var(--cb-text-muted)] text-[15px] leading-relaxed">When projects have lost direction or momentum we step in to diagnose issues and implement practical solutions. Our role is to get things back on track while protecting the owner’s interests and restoring confidence in the outcome.</p>
+            <p className="text-[var(--cb-text-muted)] leading-relaxed">When projects have lost direction or momentum we step in to diagnose issues and implement practical solutions. Our role is to get things back on track while protecting the owner’s interests and restoring confidence in the outcome.</p>
           </div>
           <div className="bg-white p-10 rounded-2xl border border-[#EDE8E0]">
             <div className="uppercase tracking-[3px] text-xs text-[var(--cb-gold)] mb-3">PROACTIVE OVERSIGHT</div>
             <h3 className="text-3xl tracking-tight mb-4">Oversight for Complex Projects</h3>
-            <p className="text-[var(--cb-text-muted)] text-[15px] leading-relaxed">For highly complex projects we provide ongoing representation to ensure alignment between the owner’s vision and execution on site from the very beginning. This prevents problems before they arise and keeps the project moving forward with clarity.</p>
+            <p className="text-[var(--cb-text-muted)] leading-relaxed">For highly complex projects we provide ongoing representation to ensure alignment between the owner’s vision and execution on site from the very beginning. This prevents problems before they arise and keeps the project moving forward with clarity.</p>
           </div>
         </div>
       </div>
@@ -129,7 +128,7 @@ export default function OwnersRepresentationPage() {
                 eyebrow="The Impact of Our Work" 
                 title="Restoring Momentum and Value" 
               />
-              <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 text-[17px] leading-relaxed">
+              <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 leading-relaxed">
                 <p>Helping clients navigate difficult situations is deeply rewarding. We leverage decades of experience across construction, relationships and problem-solving to turn challenging projects into successful ones.</p>
                 <p>By stepping in with authority, we help restore momentum, protect long-term value and give owners the peace of mind they deserve.</p>
               </div>

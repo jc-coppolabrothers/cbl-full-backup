@@ -23,14 +23,14 @@ export default function UltraLuxuryDevelopmentPage() {
   return (
     <div className="bg-[#F8F6F1]">
       {/* Hero Section */}
-      <div className="relative h-[75vh] flex items-center justify-center text-white overflow-hidden">
+      <div className="relative h-[75vh] flex items-center justify-center text-white overflow-hidden pt-12">
         <div 
           className="absolute inset-0 bg-cover bg-center" 
           style={{ backgroundImage: "url('/images/ultra-luxury-development/hero/hero.jpg')" }} 
         />
         <div className="absolute inset-0 bg-black/20" />
         <div className="relative z-10 text-center max-w-3xl px-6">
-          <div className="uppercase tracking-[4px] text-xs opacity-90 mb-4">ULTRA-LUXURY DEVELOPMENT</div>
+          <div className="uppercase tracking-[4px] text-xs text-[var(--cb-gold)] mb-4">ULTRA-LUXURY DEVELOPMENT</div>
           <p className="text-3xl md:text-4xl tracking-[-0.5px] text-white/95 text-balance">
             We assemble exceptional teams and capital to deliver world-class ultra-luxury destinations.
           </p>
@@ -45,7 +45,7 @@ export default function UltraLuxuryDevelopmentPage() {
               eyebrow="Our Role" 
               title="Assembling World-Class Ultra-Luxury Projects" 
             />
-            <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 text-[17px] leading-relaxed">
+            <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 leading-relaxed">
               <p>Coppola Brothers sits at the center of every ultra-luxury development we pursue. We identify exceptional land, assemble the right capital partners and bring in the highest-caliber operators. We coordinate and align all critical elements required for a project to succeed at the highest level, treating each development as a collective effort where every participant must perform at their best.</p>
             </div>
           </div>
@@ -79,7 +79,7 @@ export default function UltraLuxuryDevelopmentPage() {
                 eyebrow="The Strength of Our Team" 
                 title="Our Team" 
               />
-              <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 text-[17px] leading-relaxed">
+              <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 leading-relaxed">
                 <p>We have built a team with the experience and capability to deliver true ultra-luxury projects. Our leadership brings together expertise in finance, capital markets, offshore operations and technology, all working in concert toward a single standard of excellence. Our group understands what it takes to move a project from vision to reality at the highest level.</p>
               </div>
             </div>
@@ -94,7 +94,7 @@ export default function UltraLuxuryDevelopmentPage() {
           title="White Glove Execution" 
           align="center"
         />
-        <div className="prose prose-lg max-w-3xl mx-auto text-[var(--cb-text-muted)] mt-6 text-[17px] leading-relaxed">
+        <div className="prose prose-lg max-w-3xl mx-auto text-[var(--cb-text-muted)] mt-6 leading-relaxed">
           <p>We approach every development with a commitment to excellence. From land assembly to operator selection and final execution, we ensure every component meets the highest standards. This disciplined approach creates projects that feel inevitable rather than forced.</p>
         </div>
       </div>
@@ -108,8 +108,8 @@ export default function UltraLuxuryDevelopmentPage() {
                 eyebrow="Who We Work With" 
                 title="Partners at the Highest Level" 
               />
-              <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 text-[17px] leading-relaxed">
-                <p>Our ultra-luxury development work is designed for equity partners, operators and landowners to create something of lasting value. We serve as the central coordinator of each project, aligning investors and operating partners while managing the full scope of planning, preconstruction, legal, human resources, finance, and production to realize world-class results.</p>
+              <div className="prose prose-lg max-w-none text-[var(--cb-text-muted)] mt-6 leading-relaxed">
+                <p>Our ultra-luxury developments are designed for equity partners, operators and landowners to create something of lasting value. We serve as the central coordinator for each project, aligning investors and operating partners while maintaining the full scope of planning, preconstruction, legal, human resources, finance and production to realize world-class results.</p>
               </div>
             </div>
             <div>

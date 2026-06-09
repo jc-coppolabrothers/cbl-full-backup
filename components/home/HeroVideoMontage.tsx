@@ -163,9 +163,9 @@ export function HeroVideoMontage() {
             style={{ opacity: taglineOpacity }}
             className="cinzel-heading text-[42px] leading-[0.96] tracking-[-2.2px] md:text-[58px] md:tracking-[-3.2px] lg:text-[68px]"
           >
-            Understated.<br />
-            Exceptional.<br />
-            Timeless.
+            Understated<br />
+            Exceptional<br />
+            Timeless
           </motion.div>
 
           {/* Secondary Headline — fades in as you scroll (highlights the three divisions) */}
