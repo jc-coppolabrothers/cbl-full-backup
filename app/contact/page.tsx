@@ -57,7 +57,7 @@ export default function ContactPage() {
 
   return (
     <div className="max-w-5xl mx-auto px-6 py-16">
-      <div className="grid lg:grid-cols-5 gap-x-16">
+      <div className="mt-16 grid lg:grid-cols-5 gap-x-16">
         {/* Left: Intro + Details */}
         <div className="lg:col-span-2">
           <SectionHeading 

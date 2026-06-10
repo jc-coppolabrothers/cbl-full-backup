@@ -29,9 +29,9 @@ export default function UltraLuxuryDevelopmentPage() {
           style={{ backgroundImage: "url('/images/ultra-luxury-development/hero/hero.jpg')" }} 
         />
         <div className="absolute inset-0 bg-black/20" />
-        <div className="relative z-10 text-center max-w-3xl px-6">
-          <div className="uppercase tracking-[4px] text-xs text-[var(--cb-gold)] mb-4">ULTRA-LUXURY DEVELOPMENT</div>
-          <p className="text-3xl md:text-4xl tracking-[-0.5px] text-white/95 text-balance">
+        <div className="relative z-10 text-center max-w-5xl px-6">
+          <h1 className="cinzel-heading text-5xl md:text-6xl tracking-[-2.2px] mb-6 text-[var(--cb-gold)] whitespace-nowrap">Ultra-Luxury Development</h1>
+          <p className="max-w-3xl mx-auto text-3xl md:text-4xl tracking-[-0.5px] text-white/95 text-balance">
             We assemble exceptional teams and capital to deliver world-class ultra-luxury destinations.
           </p>
         </div>

@@ -375,7 +375,7 @@ export default function OurReputationContent() {
 
   return (
     <div className="bg-[var(--cb-rich-cream)]">
-      <div className="max-w-6xl mx-auto px-6 pt-16 pb-8">
+      <div className="max-w-6xl mx-auto px-6 pt-16 pb-8 mt-16">
         <div className="text-center mb-12">
           <div className="uppercase tracking-[4px] text-xs text-[var(--cb-gold)] mb-3">A RECORD OF EXCELLENCE</div>
           <h1 className="text-6xl tracking-[-2.5px]">Our Reputation is the standard</h1>

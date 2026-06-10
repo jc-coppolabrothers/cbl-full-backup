@@ -104,7 +104,7 @@ export function Navbar() {
             </SheetTrigger>
             <SheetContent side="left" className="w-[280px] p-0 !bg-[var(--cb-rich-cream)] !text-[var(--cb-navy)]">
               <div className="flex flex-col h-full pt-36">
-                <div className="px-6 py-8 space-y-6 text-base text-[var(--cb-navy)]">
+                <div className="px-6 py-8 space-y-6 text-sm text-[var(--cb-navy)]">
                   {DIVISION_LINKS.map((link, index) => (
                     <SheetClose
                       key={`${link.href}-${index}`}
@@ -112,7 +112,7 @@ export function Navbar() {
                       render={
                         <Link
                           href={link.href}
-                          className="block w-full text-left hover:text-[var(--cb-gold)] neue-haas-bold"
+                          className="block w-full text-left uppercase tracking-[3px] hover:text-[var(--cb-gold)]"
                         >
                           {link.label}
                         </Link>
@@ -127,7 +127,7 @@ export function Navbar() {
                       render={
                         <Link
                           href={link.href}
-                          className="block w-full text-left hover:text-[var(--cb-gold)] neue-haas-bold"
+                          className="block w-full text-left uppercase tracking-[3px] hover:text-[var(--cb-gold)]"
                         >
                           {link.label}
                         </Link>
@@ -145,13 +145,13 @@ export function Navbar() {
             The flex-1 left/right spacers create the side buffers.
             Hidden below md (uses hamburger menu). */}
         <div className="hidden md:flex absolute left-1/2 -translate-x-1/2">
-          <div className="flex items-center gap-8 md:gap-12 lg:gap-20 xl:gap-28 2xl:gap-[15.75rem] mr-2">
+          <div className="flex items-center gap-5 md:gap-6 lg:gap-8 xl:gap-10 2xl:gap-12 mr-2">
             {DIVISION_LINKS.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 className={cn(
-                  "text-base tracking-[0.33px] transition-colors hover:text-[var(--cb-gold)] text-[var(--cb-navy)] neue-haas-bold",
+                  "text-sm uppercase tracking-[3px] transition-colors hover:text-[var(--cb-gold)] text-[var(--cb-navy)] whitespace-nowrap",
                   pathname === link.href && "text-[var(--cb-navy)]"
                 )}
               >
@@ -165,7 +165,7 @@ export function Navbar() {
         <div className="flex-1 flex items-center justify-end">
           <Link
             href="/contact"
-            className="inline-flex items-center justify-center rounded-full bg-[var(--cb-navy)] text-white text-sm lg:text-base tracking-[2px] px-4 lg:px-6 py-1.5 lg:py-2.5 hover:bg-[var(--cb-gold)] hover:text-[var(--cb-navy)] transition-colors neue-haas-bold whitespace-nowrap ml-2"
+            className="inline-flex items-center justify-center rounded-full bg-[var(--cb-navy)] text-white text-sm uppercase tracking-[3px] px-4 lg:px-6 py-1.5 lg:py-2.5 hover:bg-[var(--cb-gold)] hover:text-[var(--cb-navy)] transition-colors whitespace-nowrap ml-2"
           >
             Begin the Conversation
           </Link>

@@ -91,7 +91,7 @@ export const LICENSES = [
 
 // Social links (refined placement in footer and contact)
 export const SOCIAL_LINKS = [
-  { label: "Instagram", href: "https://instagram.com/coppolabrothers" }, // Update with real handle
+  { label: "Instagram", href: "https://www.instagram.com/coppolabrothersllc/" }, // Updated with real handle
   { label: "LinkedIn", href: "https://linkedin.com/company/coppola-brothers-llc" }, // Update with real
 ] as const;
 

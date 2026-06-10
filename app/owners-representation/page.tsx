@@ -32,9 +32,9 @@ export default function OwnersRepresentationPage() {
           className="absolute inset-0 bg-cover bg-center" 
           style={{ backgroundImage: "url('/images/owners-representation/hero/hero.jpg')" }} 
         />
-        <div className="relative z-10 text-center max-w-3xl px-6">
-          <div className="uppercase tracking-[4px] text-xs text-[var(--cb-gold)] mb-4">OWNER'S REPRESENTATION</div>
-          <p className="text-3xl md:text-4xl tracking-[-0.5px] text-white/95 text-balance">
+        <div className="relative z-10 text-center max-w-5xl px-6 pt-25">
+          <h1 className="cinzel-heading text-5xl md:text-6xl tracking-[-2.2px] mb-6 text-[var(--cb-gold)] whitespace-nowrap">Owner's Representation</h1>
+          <p className="max-w-3xl mx-auto text-3xl md:text-4xl tracking-[-0.5px] text-white/95 text-balance">
             Resolving projects losing direction.
           </p>
         </div>
@@ -111,7 +111,7 @@ export default function OwnersRepresentationPage() {
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/20 to-black/40" />
         <div className="relative max-w-3xl mx-auto px-6 py-24 md:py-32 text-white text-center">
-          <div className="uppercase tracking-[4px] text-xs mb-4 opacity-80">OUR APPROACH</div>
+          <div className="uppercase tracking-[4px] text-xs text-[var(--cb-gold)] mb-4">OUR APPROACH</div>
           <h2 className="text-5xl md:text-6xl tracking-[-2.2px] mb-6">Strategic Problem Solving</h2>
           <p className="text-xl max-w-md mx-auto mb-10 opacity-90">
             We combine deep construction capabilities with high touch communication and seamless administrative skills, collaborating with attorneys, lenders and other professionals to resolve issues efficiently.
