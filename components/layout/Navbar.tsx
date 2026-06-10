@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu } from "lucide-react";
@@ -61,6 +61,33 @@ export function Navbar() {
   }, []);
 
   const isMinimal = !showLogoRow;
+
+  // Responsive: hide the three division links when "Owner's Representation" gets within ~pt-1 (4px) of the button
+  const [showDivisions, setShowDivisions] = useState(true);
+  const linksRef = useRef<HTMLDivElement>(null);
+  const buttonRef = useRef<HTMLAnchorElement>(null);
+
+  const updateDivisionVisibility = () => {
+    if (window.innerWidth < 768) {
+      setShowDivisions(true); // CSS 'hidden md:flex' handles below md
+      return;
+    }
+    if (!linksRef.current || !buttonRef.current) {
+      setShowDivisions(true);
+      return;
+    }
+    const linksRect = linksRef.current.getBoundingClientRect();
+    const buttonRect = buttonRef.current.getBoundingClientRect();
+    const distance = buttonRect.left - linksRect.right;
+    const threshold = 4; // pt-1 ≈ 4px
+    setShowDivisions(distance > threshold);
+  };
+
+  useEffect(() => {
+    updateDivisionVisibility();
+    window.addEventListener('resize', updateDivisionVisibility);
+    return () => window.removeEventListener('resize', updateDivisionVisibility);
+  }, []);
 
   return (
     <nav
@@ -145,7 +172,10 @@ export function Navbar() {
             The flex-1 left/right spacers create the side buffers.
             Hidden below md (uses hamburger menu). */}
         <div className="hidden md:flex absolute left-1/2 -translate-x-1/2">
-          <div className="flex items-center gap-5 md:gap-6 lg:gap-8 xl:gap-10 2xl:gap-12 mr-2">
+          <div 
+            ref={linksRef}
+            className={`flex items-center gap-5 md:gap-6 lg:gap-8 xl:gap-10 2xl:gap-12 mr-2 transition-opacity duration-200 ${showDivisions ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}
+          >
             {DIVISION_LINKS.map((link) => (
               <Link
                 key={link.href}
@@ -164,6 +194,7 @@ export function Navbar() {
         {/* Right: "Begin the Conversation" button (flex-1 + justify-end + ml-2 buffer immediately left of the button) */}
         <div className="flex-1 flex items-center justify-end">
           <Link
+            ref={buttonRef}
             href="/contact"
             className="inline-flex items-center justify-center rounded-full bg-[var(--cb-navy)] text-white text-sm uppercase tracking-[3px] px-4 lg:px-6 py-1.5 lg:py-2.5 hover:bg-[var(--cb-gold)] hover:text-[var(--cb-navy)] transition-colors whitespace-nowrap ml-2"
           >
