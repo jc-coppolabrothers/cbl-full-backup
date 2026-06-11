@@ -42,9 +42,9 @@ export function Logo({ variant = "full", className, showText = true }: LogoProps
         <img
           src={iconSrc}
           alt="Coppola Brothers Saw Blade Icon"
-          className="h-9 w-9 object-contain"
-          width={36}
-          height={36}
+          className="h-16 w-16 object-contain"
+          width={64}
+          height={64}
         />
       </Link>
     );

@@ -108,7 +108,7 @@ export function Navbar() {
           !showLogoRow && "pointer-events-none"
         )}
       >
-        <Logo variant="logo" />
+        <Logo variant="icon" />
       </motion.div>
 
       {/* ========== BOTTOM ROW: Main Navigation Bar ========== */}

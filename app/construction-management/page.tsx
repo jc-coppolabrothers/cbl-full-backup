@@ -22,24 +22,22 @@ export default function ConstructionManagementPage() {
   return (
     <div className="bg-[var(--cb-rich-cream)]">
       {/* Hero / Opening Statement */}
-      <div className="relative w-full text-white">
-        {/* Full hero image shown without cropping */}
-        <img 
-          src="/images/construction-management/hero/main.jpg" 
-          alt="Luxury waterfront home with pool and intracoastal waterway, full view of the property used for the Construction Management hero" 
-          className="w-full h-auto" 
+      <div className="relative h-[calc(75vh+15rem)] text-white overflow-hidden pt-12">
+        <div 
+          className="absolute inset-0 bg-cover bg-center" 
+          style={{ backgroundImage: "url('/images/construction-management/hero/main.jpg')" }} 
         />
-        {/* Dark gradient overlay for text readability */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/20 to-black/45" />
-        {/* Text overlay brought up pt-175 from center */}
-        <div className="absolute inset-0 flex items-center justify-center">
-          <div className="relative max-w-5xl mx-auto px-6 pb-6 text-center -mt-175">
-            <h1 className="cinzel-heading text-5xl md:text-6xl tracking-[-2.2px] mb-6 text-[var(--cb-gold)]">Construction Management</h1>
-            <p className="max-w-3xl mx-auto text-xl md:text-2xl tracking-[-0.3px] text-white/95 text-balance text-center">
-              We serve as a trusted extension of the owner’s team, bringing the perspective of an advisor and the accountability of a contractor. Our work is reserved for clients who expect extraordinary results and understand that true quality is delivered through experience, transparency and an unwavering attention to detail.
-            </p>
-          </div>
-        </div>
+        <div className="absolute inset-0 bg-black/55" />
+
+        {/* Heading perfectly centered in the hero */}
+        <h1 className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 cinzel-heading text-5xl md:text-6xl tracking-[-2.2px] text-[var(--cb-gold)] z-10">
+          Construction Management
+        </h1>
+
+        {/* Subtext positioned directly below the centered heading */}
+        <p className="absolute left-1/2 top-[calc(50%+4rem)] -translate-x-1/2 max-w-3xl text-3xl md:text-4xl tracking-[-0.5px] text-white/95 text-balance text-center z-10">
+          We serve as a trusted extension of the owner’s team, bringing the perspective of an advisor and the accountability of a contractor. Our work is reserved for clients who expect extraordinary results and understand that true quality is delivered through experience, transparency and an unwavering attention to detail.
+        </p>
       </div>
 
       {/* Our Model */}

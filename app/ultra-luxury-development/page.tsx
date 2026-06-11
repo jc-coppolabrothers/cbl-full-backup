@@ -23,13 +23,13 @@ export default function UltraLuxuryDevelopmentPage() {
   return (
     <div className="bg-[#F8F6F1]">
       {/* Hero Section */}
-      <div className="relative h-[75vh] flex items-center justify-center text-white overflow-hidden pt-12">
+      <div className="relative h-[calc(75vh+15rem)] flex items-center justify-center text-white overflow-hidden pt-12">
         <div 
           className="absolute inset-0 bg-cover bg-center" 
           style={{ backgroundImage: "url('/images/ultra-luxury-development/hero/hero.jpg')" }} 
         />
         <div className="absolute inset-0 bg-black/20" />
-        <div className="relative z-10 text-center max-w-5xl px-6">
+        <div className="relative z-10 flex flex-col items-center text-center max-w-5xl px-6">
           <h1 className="cinzel-heading text-5xl md:text-6xl tracking-[-2.2px] mb-6 text-[var(--cb-gold)] whitespace-nowrap">Ultra-Luxury Development</h1>
           <p className="max-w-3xl mx-auto text-3xl md:text-4xl tracking-[-0.5px] text-white/95 text-balance">
             We assemble exceptional teams and capital to deliver world-class ultra-luxury destinations.

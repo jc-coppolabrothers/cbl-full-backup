@@ -17,7 +17,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-x-8 gap-y-12 border-b border-white/15 pb-14">
           {/* Brand */}
           <div className="md:col-span-5">
-            <Logo variant="full" className="mb-6" />
+            <Logo variant="logo" className="mb-6 scale-[0.82] origin-left brightness-0 invert" />
             <p className="max-w-md text-white/70 text-[15px] leading-relaxed tracking-[-0.1px]">
               Understated elegance. Exceptional outcomes. <br className="hidden sm:block" />
               Serving the most discerning clients across the globe.
